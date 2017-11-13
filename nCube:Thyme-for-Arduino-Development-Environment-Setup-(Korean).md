@@ -28,4 +28,4 @@ Intelligence Code Completion기능을 위해 Clang이 요구된다.
 
 ## nCube:Thyme for Arduino Examples Application
 - [nCube-base](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki/nCube:Thyme-for-Arduino---example-:-nCube-base-(Korean)) ([ENG 버전](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki/nCube:Thyme-for-Arduino---example-:-nCube-base-(English))) 
-- [nCube-base2](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki/nCube:Thyme-for-Arduino---example-:-nCube-base2-(Korean))) ([ENG 버전](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki/nCube:Thyme-for-Arduino---example-:-nCube-base2-(English))
+- [nCube-base2](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki/nCube:Thyme-for-Arduino---example-:-nCube-base2-(Korean)) ([ENG 버전](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki/nCube:Thyme-for-Arduino---example-:-nCube-base2-(English)))
