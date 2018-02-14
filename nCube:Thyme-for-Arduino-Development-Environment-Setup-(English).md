@@ -25,6 +25,6 @@ From [LLVM official web site](http://releases.llvm.org/download.html) , download
 3. You can find the project in <br/>C:\Users\[User account]\Documents\PlatformIO\Projects<br/> Click ‘Add Project Folder’ menu on File tab of Atom Editor, and choose the project.
 <img width="600" src="https://user-images.githubusercontent.com/29790334/32413250-16360ab6-c251-11e7-8c1a-0c9ad46a9e3a.png">
 
-## nCube:Thyme for Arduino Application
+## nCube:Thyme for Arduino Application Development guide as following below
 - [nCube-base](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki/nCube:Thyme-for-Arduino---example-:-nCube-base-(English)) ([KR version](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki/nCube:Thyme-for-Arduino---example-:-nCube-base-(Korean))) 
 - [nCube-base2](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki/nCube:Thyme-for-Arduino---example-:-nCube-base2-(English)) ([KR version](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki/nCube:Thyme-for-Arduino---example-:-nCube-base2-(Korean)))
