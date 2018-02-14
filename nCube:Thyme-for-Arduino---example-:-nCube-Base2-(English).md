@@ -1,4 +1,4 @@
-# nCube:Thyme for Arduino - example : nCube-base2
+# nCube:Thyme for Arduino - example : nCube-Base2
 
 ## Hardware
 1. [Adafruit Feather M0](https://www.adafruit.com/product/3010)
