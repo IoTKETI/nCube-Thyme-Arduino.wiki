@@ -44,6 +44,6 @@ Board와 Framework를 이용자의 환경에 맞춰 선택하고, Finish 버튼�
 C:\Users\\[User account]\Documents\PlatformIO\Projects<br/>위의 경로에서 새로 생성한 프로젝트를 찾을 수 있으며, Atom Editor로 프로젝트를 불러오기 위해 File탭의 Add Project Folder 메뉴를 클릭하여 프로젝트를 불러온다. <br/><br/>
 
 ### nCube:Thyme for Arduino libraries importing
-<img width="500" src="https://user-images.githubusercontent.com/29790334/36255007-936b8ee0-1290-11e8-864f-9cf88b94cf51.png"> <br/>
+<img width="600" src="https://user-images.githubusercontent.com/29790334/36257277-8b5484e2-1299-11e8-8ac6-32856d14a212.png"> <br/>
 위에서 다운로드 받고 압축을 풀어두었던 nCube:Thyme for Arduino 라이브러리들을<br/> 
 C:\Users\\[User account]\Documents\PlatformIO\Projects\\[Project name created]\lib 디렉토리 아래로 옯겨준다.
