@@ -31,7 +31,7 @@ nCube-Base2 application require libraries below
     * OneM2MClient
     * OverTheAir
     * TasCCS811
-    * WiFi101
+    * WiFi101 <br/>
 To import global libraries, download the libraries in each official github repository. For local libraries, you can download on [nCube-Thyme-Arduino](https://github.com/IoTKETI/nCube-Thyme-Arduino) at once. <br/>
 
 
