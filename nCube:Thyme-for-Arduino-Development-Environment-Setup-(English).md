@@ -39,5 +39,5 @@ Select the Board and Framework according to your environment.<br/> After configu
 You can find the project in <br/>C:\Users\\[User account]\Documents\PlatformIO\Projects<br/> Click ‘Add Project Folder’ menu on File tab of Atom Editor, and choose the project.<br/><br/>
 
 ### nCube:Thyme for Arduino libraries importing
-<img width="500" src="https://user-images.githubusercontent.com/29790334/36255007-936b8ee0-1290-11e8-864f-9cf88b94cf51.png"> <br/>
+<img width="500" src="https://user-images.githubusercontent.com/29790334/36257277-8b5484e2-1299-11e8-8ac6-32856d14a212.png"> <br/>
 Move the nCube:Thyme for Arduino that you downloaded and unzip to the lib directory under C:\Users\\[User account]\Documents\PlatformIO\Projects\\[Project name created].
