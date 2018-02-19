@@ -32,50 +32,44 @@ Next, move these libraries to your arduino project libraries directory where is 
 - It's depending on the input of R, G, B pins
 
 
-## nCube:Thyme for Arduino Application - nCube-Base2 Development
+## nCube-Base2 Application Development
 
 ### Hardware Connection
 Adafruit Feather M0 and Sensors wired like picture below. <br/>
 <img width="666" src="https://user-images.githubusercontent.com/29790334/32718856-ced02dbc-c8a1-11e7-8b73-051e48a732f4.png">
 
 ### nCube-Base2 Arudino sketch
-Move nCube-Base2.ino Arduino sketch example code under lib/oneM2MClient/examples/nCube-Base2 to src directory,  <br/>
+Copy nCube-Base2.ino Arduino sketch example code under lib/oneM2MClient/examples/nCube-Base2 to src directory,  <br/>
 like picture below. <br/>
 <img width="350" src="https://user-images.githubusercontent.com/29790334/36366303-d4bea8e8-1590-11e8-8a1b-345ea0519d88.png">
 
-### nCube-Base2 upload & execution
-To compile and upload, click upload button on PlatformIO tool bar. <br/>
+### nCube-Base2 Arduino sketch upload & execution
 <img width="400" src="https://user-images.githubusercontent.com/29790334/36366447-80c10b7c-1591-11e8-9b4e-ba9b35d92b52.png"> <br/>
+To compile and upload, click upload button on PlatformIO tool bar. <br/>
+
+
+<img width="400" src="https://user-images.githubusercontent.com/29790334/36366448-810362a6-1591-11e8-87e9-758df719d3eb.png"> <br/>
 To check whether nCube-Base2 application running or not, open serial monitot. <br/>
 click serial monitor button on PlatformIO tool bar. <br/>
-<img width="400" src="https://user-images.githubusercontent.com/29790334/36366448-810362a6-1591-11e8-87e9-758df719d3eb.png"> <br/>
+
+<img width="600" src="https://user-images.githubusercontent.com/29790334/36372675-0ea0cd62-15a9-11e8-8122-96af873058ab.png"> <br/>
+Connect to 'wifi101-XXXX' (different name for each Adafruit Feather M0 board) displayed on the serial monitor using the WiFi of smartphone of laptop. <br/>
+
+<img width="300" src="https://user-images.githubusercontent.com/29790334/36372989-181d332a-15aa-11e8-9781-463fc7836cad.png"> <br/>
+And then, open web browser to connect 'http://wifi101.local'. <br/>
+Enter the SSID of the AP to be connected under the Network Name, the Password corresponding to the AP below the Passphrase, and connect to the WiFi by clicking the Connect button. <br/>
+
+<img width="600" src="https://user-images.githubusercontent.com/29790334/36375658-745348e2-15b3-11e8-85ca-66916db7974d.png"> <br/>
+Now nCube-Base2 create resources and upload sensing value. These sequences are displayed in serial monitor. <br/>
 
 
+## nCube-Base2 Sensing Value Query 
 
-
-nCube-Base2 application require libraries below
-* global libraries
-    * [ArduinoJson](https://github.com/bblanchon/ArduinoJson)
-    * [PubSubClient](https://github.com/knolleary/pubsubclient)
-* local libraries
-    * OneM2MClient
-    * OverTheAir
-    * TasCCS811
-    * WiFi101 <br/>
-To import global libraries, download the libraries in each official github repository. For local libraries, you can download on [nCube-Thyme-Arduino](https://github.com/IoTKETI/nCube-Thyme-Arduino) at once. <br/>
-
-
-Open the Arduino development tool 
-2. [Download OneM2MClient library](https://github.com/IoTKETI/nCube-Thyme-Arduino.git) and move it to development tool's library directory
-3. Load the nCube-base2 example sketch from OneM2MClient library's example directory
-4. Edit AE-ID to avoid duplication with other devices
-
-## nCube-base Execution
 1. Connect adafruit feather M0 to PC via micro USB cable
 2. Compile and Upload the sketch to board
 3. Check the SSID of adafruit Feather M0 of AP mode via serial monitor, connect to the SSID and set up WiFi connection
 
-## Measured Values Checking & LED Control
+## nCube-Base2 RGB-LED Control
 1. Open [Mobius Resource Monitoring Tool](http://203.253.128.161:7575/#!/monitor) and input your AE-ID
 2. You can check the CO2 value on Co2 container
 3. You can control the led by creating cin in the led container
