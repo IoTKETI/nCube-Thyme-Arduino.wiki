@@ -10,7 +10,7 @@
 * [ArduinoJson](https://github.com/bblanchon/ArduinoJson) github page
 * [PubSubClient](https://github.com/knolleary/pubsubclient) github page
 
-그런 다음이 nCube:Thyme for Arduino Libraries 디렉토리로 이동합니다 여기서 nCube :nCube:Thyme for Arduino Libraries는 아래 그림과 같이 배치됩니다. <br/>
+그런 다음이 nCube:Thyme for Arduino Libraries 디렉토리로 이동합니다 여기서 nCube:Thyme for Arduino Libraries는 아래 그림과 같이 배치됩니다. <br/>
 <img width="350" src="https://user-images.githubusercontent.com/29790334/36365344-7c281254-158c-11e8-8830-9701c6f391ca.png"> </br>
 
 
