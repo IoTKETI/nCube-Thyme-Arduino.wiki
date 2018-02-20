@@ -45,6 +45,9 @@
 <img width="350" src="https://user-images.githubusercontent.com/29790334/36366303-d4bea8e8-1590-11e8-8a1b-345ea0519d88.png">
 
 ### nCube-Base2 Arduino sketch 업로드 & 실행
+<img width="400" src="https://user-images.githubusercontent.com/29790334/36412628-5e6d83de-165e-11e8-90b2-d0acbfd1ec4b.jpg"> <br/>
+USB 케이블을 사용하여 Adafruit Feather M0 보드와 PC를 연결합니다. <br/>
+
 <img width="400" src="https://user-images.githubusercontent.com/29790334/36366447-80c10b7c-1591-11e8-9b4e-ba9b35d92b52.png"> <br/>
 nCube-Base2.ino Arduino sketch 예제 코드를 컴파일 및 업로드 하기위해 PlatformIO 툴바에서 Upload 버튼을 클릭합니다. <br/>
 
