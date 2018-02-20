@@ -36,7 +36,8 @@ Next, move these libraries to your arduino project libraries directory where is 
 
 ### Hardware Connection
 Adafruit Feather M0 and Sensors wired like picture below. <br/>
-<img width="666" src="https://user-images.githubusercontent.com/29790334/32718856-ced02dbc-c8a1-11e7-8b73-051e48a732f4.png">
+<img width="666" src="https://user-images.githubusercontent.com/29790334/32718856-ced02dbc-c8a1-11e7-8b73-051e48a732f4.png"> <br/>
+<img width="666" src="https://user-images.githubusercontent.com/29790334/36410155-adaf6ef0-1652-11e8-919f-82822c34480a.png">
 
 ### nCube-Base2 Arudino sketch
 Copy nCube-Base2.ino Arduino sketch example code under lib/oneM2MClient/examples/nCube-Base2 to src directory,  <br/>
@@ -46,7 +47,6 @@ like picture below. <br/>
 ### nCube-Base2 Arduino sketch upload & execution
 <img width="400" src="https://user-images.githubusercontent.com/29790334/36366447-80c10b7c-1591-11e8-9b4e-ba9b35d92b52.png"> <br/>
 To compile and upload, click upload button on PlatformIO tool bar. <br/>
-
 
 <img width="400" src="https://user-images.githubusercontent.com/29790334/36366448-810362a6-1591-11e8-87e9-758df719d3eb.png"> <br/>
 To check whether nCube-Base2 application running or not, open serial monitot. <br/>
@@ -62,14 +62,30 @@ Enter the SSID of the AP to be connected under the Network Name, the Password co
 <img width="600" src="https://user-images.githubusercontent.com/29790334/36375658-745348e2-15b3-11e8-85ca-66916db7974d.png"> <br/>
 Now nCube-Base2 create resources and upload sensing value. These sequences are displayed in serial monitor. <br/>
 
+## nCube-Base2 Data Query & Control
 
-## nCube-Base2 Sensing Value Query 
+## nCube-Base2 Sensing Values Query 
+To query sensing values, open [Mobius Resource Monitor](http://203.253.128.161:7575). <br/>
 
-1. Connect adafruit feather M0 to PC via micro USB cable
-2. Compile and Upload the sketch to board
-3. Check the SSID of adafruit Feather M0 of AP mode via serial monitor, connect to the SSID and set up WiFi connection
+<img width="600" src="https://user-images.githubusercontent.com/29790334/36409550-805952d4-164f-11e8-985d-20113924f3ac.png"> <br/>
+Type AE_NAME variable's value in Resource Path like picture above. <br/>
+And click start button. <br/>
+
+<img width="600" src="https://user-images.githubusercontent.com/29790334/36409708-7314b428-1650-11e8-91d8-eca956a366e0.png"> <br/>
+You can see the resource structure of the  nCube-Base2 application. <br/>
+
+<img width="600" src="https://user-images.githubusercontent.com/29790334/36409910-875f7016-1651-11e8-9a66-646409049dc0.png"> <br/>
+In each cnt, tvoc, temp, co2, sensing values uploaded.
+
 
 ## nCube-Base2 RGB-LED Control
-1. Open [Mobius Resource Monitoring Tool](http://203.253.128.161:7575/#!/monitor) and input your AE-ID
-2. You can check the CO2 value on Co2 container
-3. You can control the led by creating cin in the led container
+To control RGB-LED, create cin on led cnt. <br/>
+
+<img width="600" src="https://user-images.githubusercontent.com/29790334/36410011-1d0c69a2-1652-11e8-8793-52853c3492ee.png"> <br/>
+Move your mouse on led cnt, and click right button, create. <br/>
+
+<img width="600" src="https://user-images.githubusercontent.com/29790334/36410013-1ebdd90c-1652-11e8-9939-420bf7d506a7.png"> <br/>
+Input number from 0 to 7 in Content(con), and click create button. <br/>
+
+<img width="600" src="https://user-images.githubusercontent.com/29790334/36410154-abfce8da-1652-11e8-8168-ebb44bf4aa8a.png"> <br/>
+Each Red, Green, Blue LED will turn on according to con value. <br/>
