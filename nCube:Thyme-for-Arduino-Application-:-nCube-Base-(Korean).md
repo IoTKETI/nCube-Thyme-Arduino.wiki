@@ -1,32 +1,92 @@
 # nCube:Thyme for Arduino - Application : nCube-Base
 
+## 개발환경 설정
+### 통합 개발환경 설치 & nCube:Thyme for Arduino Libraries 다운로드
+* [nCube:Thyme for Arduino Development Environment Setup (English)](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki/nCube:Thyme-for-Arduino-Development-Environment-Setup-(English))
+* [nCube:Thyme for Arduino Development Environment Setup (Korean)](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki/nCube:Thyme-for-Arduino-Development-Environment-Setup-(Korean))
+
+### Json & MQTT Libraries for Arduino 다운로드
+우선 아래 링크 된 github 페이지를 통해 ArduinoJson과 PubSubClient 라이브러리를 다운로드합니다.
+* [ArduinoJson](https://github.com/bblanchon/ArduinoJson) github page
+* [PubSubClient](https://github.com/knolleary/pubsubclient) github page
+
+다음으로 다운로드 받은 라이브러리들을 nCube:Thyme for Arduino Libraries 디렉토리로 복사합니다. nCube:Thyme for Arduino Libraries는 아래 그림과 같이 배치됩니다. <br/>
+<img width="350" src="https://user-images.githubusercontent.com/29790334/36365344-7c281254-158c-11e8-8830-9701c6f391ca.png"> </br>
+
+
 ## 하드웨어
-1. [Adafruit Feather M0](https://www.adafruit.com/product/3010)
-- Cortex M0 프로세서
+### [Adafruit Feather M0](https://www.adafruit.com/product/3010)
+<img width="450" src="https://user-images.githubusercontent.com/29790334/36253350-9cca8280-128a-11e8-885c-042dcf538d7b.png"> </br>
+- Cortex M0 processor
 - SPI, I2C, UART 통신 지원
-- 802.11bgn 을 지원하는 Atmel WINC1500 WiFi 칩
-2. CM1106 CO2 센서
-- 대기중의 CO2 값 측정
-- 측정값은 UART 통신을 이용해 보드로 업로드
-3. RGB LED
-- 적색, 녹색, 청색 3개의 LED 내장
-- R,G,B 핀의 입력에 따라 각 LED 빛을 냄
+- 802.11bgn을 지원하는 Atmel WINC1500 WiFi chip
 
-## 하드웨어의 연결
-<img width="666" alt="2017-11-04 11 20 14" src="https://user-images.githubusercontent.com/29790334/32406163-c12f5d32-c1b6-11e7-8dbb-7f0e9e9f6a16.png">
+### CM1106 CO2 Sensor
+<img width="350" src="https://user-images.githubusercontent.com/29790334/36411215-cd31af9a-1657-11e8-9017-de5e13cbb544.jpg"> </br>
+- 대기중의 Co2, TVOC(TOTAL Volatile Organic Compounds), 온도 값을 측정합니다
+- UART 통신을 통해 Arduino에 센서 값을 업로드합니다.
 
-## 소프트웨어
-1. 아두이노 개발 도구 열기
-2. [OneM2MClient 라이브러리 다운로드](https://github.com/IoTKETI/nCube-Thyme-Arduino.git)받고, 개발 도구의 라이브러리 폴더로 옮기기
-3. OneM2MClient 의 examples 폴더에서 nCube-base 예제 스케치 열기
-4. 다른 기기와의 충돌을 피하기 위해 AE-ID 수정하기
+### RGB LED
+<img width="200" src="https://user-images.githubusercontent.com/29790334/36253422-dd95b30c-128a-11e8-9767-a59b59c141ad.png"> </br>
+- RGB 3-color LED 보드는 빨간색, 녹색, 파란색깔로 켜집니다.
+- RGB 3-color LED 보드는 R, G, B 핀의 입력에 따라 동작됩니다. 
 
-## nCube-base 실행
-1. micro USB 케이블로 adafruit feather M0와 PC 연결
-2. 스케치 컴파일, 업로드
-3. 시리얼 모니터를 실행해 AP 모드의 adafruit feather M0의 SSID를 확인하고, 해당 SSID를 통해 WiFi로 접속하여 adafruit feather M0가 사용할 WiFI 설정
 
-## CO2값 확인과 LED 제어
-1. [Mobius Resource Monitoring Tool](http://203.253.128.161:7575/#!/monitor)를 열고, AE-ID 입력
-2. Co2 컨테이너 내의 CO2 값 확인
-3. led 컨테이너 내에 cin을 생성하여 led 제어
+## nCube-Base 응용 프로그램 개발
+
+### 하드웨어 연결
+아래의 그림과 같이 Adafruit Feather M0 보드와 센서를 연결합니다. <br/>
+<img width="666" alt="2017-11-04 11 20 14" src="https://user-images.githubusercontent.com/29790334/36412779-f6bd6046-165e-11e8-96fa-186fa8e104cf.png">
+
+### nCube-Base Arudino sketch
+아래의 그림과 같이 lib/oneM2MClient/examples/nCube-Base 디렉토리에 있는 nCube-Base.ino Arduino sketch 예제 코드를 src 디렉토리에 복사합니다. <br/>
+ <br/>
+<img width="350" src="https://user-images.githubusercontent.com/29790334/36366303-d4bea8e8-1590-11e8-8a1b-345ea0519d88.png">
+
+### nCube-Base Arduino sketch 업로드 & 실행
+<img width="400" src="https://user-images.githubusercontent.com/29790334/36412628-5e6d83de-165e-11e8-90b2-d0acbfd1ec4b.jpg"> <br/>
+USB 케이블을 사용하여 Adafruit Feather M0 보드와 PC를 연결합니다. <br/>
+
+<img width="400" src="https://user-images.githubusercontent.com/29790334/36366447-80c10b7c-1591-11e8-9b4e-ba9b35d92b52.png"> <br/>
+nCube-Base.ino Arduino sketch 예제 코드를 컴파일 및 업로드 하기위해 PlatformIO 툴바에서 Upload 버튼을 클릭합니다. <br/>
+
+<img width="400" src="https://user-images.githubusercontent.com/29790334/36366448-810362a6-1591-11e8-87e9-758df719d3eb.png"> <br/>
+nCube-Base 응용 프로그램의 실행 여부를 확인하기 위해 시리얼 모니터를 사용합니다.<br/>
+PlatformIO 툴바에서 시리얼 모니터 버튼을 클릭합니다. <br/>
+
+<img width="600" src="https://user-images.githubusercontent.com/29790334/36372675-0ea0cd62-15a9-11e8-8122-96af873058ab.png"> <br/>
+노트북 또는 스마트폰의 WiFi를 이용하여 시리얼 모니터에 표시된 'wifi101-XXXX' (different name for each Adafruit Feather M0 board)에 연결합니다. <br/>
+
+<img width="300" src="https://user-images.githubusercontent.com/29790334/36372989-181d332a-15aa-11e8-9781-463fc7836cad.png"> <br/>
+그리고 웹 브라우저를 열어, URL 주소창에 'http://wifi101.local'를 입력합니다. <br/>
+Network Name 아래에는 연결할 AP의 SSID를 입력하고, Pass phrase 아래에는 AP의 패스워드를 입력한 후 connect 버튼을 클릭합니다. <br/>
+
+<img width="600" src="https://user-images.githubusercontent.com/29790334/36375658-745348e2-15b3-11e8-85ca-66916db7974d.png"> <br/>
+WiFi를 연결하면 nCube-Base가 리소스를 생성하고 센서의 센싱 값을 업로드합니다. 결과는 시리얼 모니터로 확인할 수 있습니다. <br/>
+
+## nCube-Base 데이터 조회 & 제어
+
+### nCube-Base 센서 데이터 조회 
+센서의 데이터를 조회하기 위해, [Mobius Resource Monitor](http://203.253.128.161:7575)를 엽니다. <br/>
+
+<img width="600" src="https://user-images.githubusercontent.com/29790334/36409550-805952d4-164f-11e8-985d-20113924f3ac.png"> <br/>
+위 그림과 같이 Resource Path에 변수 AE_NAME의 값을 입력하고 Start 버튼을 클릭합니다. <br/>
+
+<img width="600" src="https://user-images.githubusercontent.com/29790334/36412420-7b1de038-165d-11e8-9d36-e06476f9227b.png"> <br/>
+위 그림은 조회된 nCube-Base 응용 프로그램의 리소스 구조입니다. <br/>
+
+<img width="600" src="https://user-images.githubusercontent.com/29790334/36412494-dc958636-165d-11e8-9b5b-0deabdcd18f6.png"> <br/>
+Container(cnt)에 co2의 센싱 값이 업로드됩니다.
+
+
+### nCube-Base RGB-LED Control
+RGB-LED를 제어하기 위해 led cnt에 Content-Instance(cin)을 생성합니다. <br/>
+
+<img width="600" src="https://user-images.githubusercontent.com/29790334/36412551-1c3f8c50-165e-11e8-8405-49fc2f514f4c.png"> <br/>
+led cnt 위에 마우스를 올려두고 오르쪽 버튼을 클릭하여 Create를 클릭합니다. <br/>
+
+<img width="600" src="https://user-images.githubusercontent.com/29790334/36410013-1ebdd90c-1652-11e8-9939-420bf7d506a7.png"> <br/>
+Content(con)에 0~7의 숫자를 선택하여 입력하고 Create 버튼을 클릭합니다. <br/>
+
+<img width="600" src="https://user-images.githubusercontent.com/29790334/36410154-abfce8da-1652-11e8-8168-ebb44bf4aa8a.png"> <br/>
+위의 그림과 같이 LED는 con의 값에 따라 빨간색, 녹색, 파란색으로 켜집니다. <br/>
