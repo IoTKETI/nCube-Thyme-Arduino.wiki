@@ -45,6 +45,9 @@ like picture below. <br/>
 <img width="350" src="https://user-images.githubusercontent.com/29790334/36366303-d4bea8e8-1590-11e8-8a1b-345ea0519d88.png">
 
 ### nCube-Base2 Arduino sketch upload & execution
+<img width="400" src="https://user-images.githubusercontent.com/29790334/36412628-5e6d83de-165e-11e8-90b2-d0acbfd1ec4b.jpg"> <br/>
+Connect Adafruit Feather M0 to PC using usb cable. <br/>
+
 <img width="400" src="https://user-images.githubusercontent.com/29790334/36366447-80c10b7c-1591-11e8-9b4e-ba9b35d92b52.png"> <br/>
 To compile and upload, click upload button on PlatformIO tool bar. <br/>
 
@@ -64,7 +67,7 @@ Now nCube-Base2 create resources and upload sensing value. These sequences are d
 
 ## nCube-Base2 Data Query & Control
 
-## nCube-Base2 Sensing Values Query 
+### nCube-Base2 Sensing Values Query 
 To query sensing values, open [Mobius Resource Monitor](http://203.253.128.161:7575). <br/>
 
 <img width="600" src="https://user-images.githubusercontent.com/29790334/36409550-805952d4-164f-11e8-985d-20113924f3ac.png"> <br/>
@@ -78,7 +81,7 @@ You can see the resource structure of the  nCube-Base2 application. <br/>
 In each cnt, tvoc, temp, co2, sensing values uploaded.
 
 
-## nCube-Base2 RGB-LED Control
+### nCube-Base2 RGB-LED Control
 To control RGB-LED, create cin on led cnt. <br/>
 
 <img width="600" src="https://user-images.githubusercontent.com/29790334/36410011-1d0c69a2-1652-11e8-8793-52853c3492ee.png"> <br/>
