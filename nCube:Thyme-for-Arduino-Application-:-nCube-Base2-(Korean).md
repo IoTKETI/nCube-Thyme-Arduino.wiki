@@ -1,32 +1,91 @@
 # nCube:Thyme for Arduino - Application : nCube-Base2
 
+## 개발환경 설정
+### 통합 개발환경 설치 & nCube:Thyme for Arduino Libraries 다운로드
+* [nCube:Thyme for Arduino Development Environment Setup (English)](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki/nCube:Thyme-for-Arduino-Development-Environment-Setup-(English))
+* [nCube:Thyme for Arduino Development Environment Setup (Korean)](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki/nCube:Thyme-for-Arduino-Development-Environment-Setup-(Korean))
+
+### Json & MQTT Libraries for Arduino 다운로드
+우선 아래 링크 된 github 페이지를 통해 ArduinoJson과 PubSubClient 라이브러리를 다운로드하십시오.
+* [ArduinoJson](https://github.com/bblanchon/ArduinoJson) github page
+* [PubSubClient](https://github.com/knolleary/pubsubclient) github page
+
+그런 다음이 nCube:Thyme for Arduino Libraries 디렉토리로 이동하십시오. 여기서 nCube :nCube:Thyme for Arduino Libraries는 아래 그림과 같이 배치됩니다. <br/>
+<img width="350" src="https://user-images.githubusercontent.com/29790334/36365344-7c281254-158c-11e8-8830-9701c6f391ca.png"> </br>
+
+
 ## 하드웨어
-1. [Adafruit Feather M0](https://www.adafruit.com/product/3010)
-- Cortex M0 프로세서
+### [Adafruit Feather M0](https://www.adafruit.com/product/3010)
+<img width="450" src="https://user-images.githubusercontent.com/29790334/36253350-9cca8280-128a-11e8-885c-042dcf538d7b.png"> </br>
+- Cortex M0 processor
 - SPI, I2C, UART 통신 지원
-- 802.11bgn 을 지원하는 Atmel WINC1500 WiFi 칩
-2. [CCS811 대기질 센서](https://www.adafruit.com/product/3566)
-- 대기중의 CO2, TVOC(총 유기 휘발성 화합물), 온도 값 측정
-- 측정값은 I2C 통신을 이용해 보드로 업로드
-3. RGB LED
-- 적색, 녹색, 청색 3개의 LED 내장
-- R,G,B 핀의 입력에 따라 각 LED 빛을 냄
+- 802.11bgn을 지원하는 Atmel WINC1500 WiFi chip
 
-## 하드웨어의 연결
-<img width="666" alt="2017-11-04 11 20 14" src="https://user-images.githubusercontent.com/29790334/32718856-ced02dbc-c8a1-11e7-8b73-051e48a732f4.png">
+### [CCS811 Air Quality Sensor](https://www.adafruit.com/product/3566)
+<img width="250" src="https://user-images.githubusercontent.com/29790334/36253418-db7a508c-128a-11e8-95c1-7801239d30a5.png"> </br>
+- Co2 측정, TVOC(TOTAL Volatile Organic Compounds), 공기의 온도 값을 측정
+- I2C 통신을 통해 Arduino에 센서 값을 업로드
 
-## 소프트웨어
-1. 아두이노 개발 도구 열기
-2. [OneM2MClient 라이브러리 다운로드](https://github.com/IoTKETI/nCube-Thyme-Arduino.git)받고, 개발 도구의 라이브러리 폴더로 옮기기
-3. OneM2MClient 의 examples 폴더에서 nCube-base2 예제 스케치 열기
-4. 다른 기기와의 충돌을 피하기 위해 AE-ID 수정하기
+### RGB LED
+<img width="200" src="https://user-images.githubusercontent.com/29790334/36253422-dd95b30c-128a-11e8-9767-a59b59c141ad.png"> </br>
+- RGB 3-color LED board operates red, green and blue LEDs
+- It's depending on the input of R, G, B pins
 
-## nCube-base 실행
-1. micro USB 케이블로 adafruit feather M0와 PC 연결
-2. 스케치 컴파일, 업로드
-3. 시리얼 모니터를 실행해 AP 모드의 adafruit feather M0의 SSID를 확인하고, 해당 SSID를 통해 WiFi로 접속하여 adafruit feather M0가 사용할 WiFI 설정
 
-## CO2값 확인과 LED 제어
-1. [Mobius Resource Monitoring Tool](http://203.253.128.161:7575/#!/monitor)를 열고, AE-ID 입력
-2. Co2 컨테이너 내의 CO2, TVOC, 온도 값 확인
-3. led 컨테이너 내에 cin을 생성하여 led 제어
+## nCube-Base2 Application Development
+
+### Hardware Connection
+Adafruit Feather M0 and Sensors wired like picture below. <br/>
+<img width="666" src="https://user-images.githubusercontent.com/29790334/32718856-ced02dbc-c8a1-11e7-8b73-051e48a732f4.png"> <br/>
+<img width="666" src="https://user-images.githubusercontent.com/29790334/36410155-adaf6ef0-1652-11e8-919f-82822c34480a.png">
+
+### nCube-Base2 Arudino sketch
+Copy nCube-Base2.ino Arduino sketch example code under lib/oneM2MClient/examples/nCube-Base2 to src directory,  <br/>
+like picture below. <br/>
+<img width="350" src="https://user-images.githubusercontent.com/29790334/36366303-d4bea8e8-1590-11e8-8a1b-345ea0519d88.png">
+
+### nCube-Base2 Arduino sketch upload & execution
+<img width="400" src="https://user-images.githubusercontent.com/29790334/36366447-80c10b7c-1591-11e8-9b4e-ba9b35d92b52.png"> <br/>
+To compile and upload, click upload button on PlatformIO tool bar. <br/>
+
+<img width="400" src="https://user-images.githubusercontent.com/29790334/36366448-810362a6-1591-11e8-87e9-758df719d3eb.png"> <br/>
+To check whether nCube-Base2 application running or not, open serial monitot. <br/>
+click serial monitor button on PlatformIO tool bar. <br/>
+
+<img width="600" src="https://user-images.githubusercontent.com/29790334/36372675-0ea0cd62-15a9-11e8-8122-96af873058ab.png"> <br/>
+Connect to 'wifi101-XXXX' (different name for each Adafruit Feather M0 board) displayed on the serial monitor using the WiFi of smartphone of laptop. <br/>
+
+<img width="300" src="https://user-images.githubusercontent.com/29790334/36372989-181d332a-15aa-11e8-9781-463fc7836cad.png"> <br/>
+And then, open web browser to connect 'http://wifi101.local'. <br/>
+Enter the SSID of the AP to be connected under the Network Name, the Password corresponding to the AP below the Passphrase, and connect to the WiFi by clicking the Connect button. <br/>
+
+<img width="600" src="https://user-images.githubusercontent.com/29790334/36375658-745348e2-15b3-11e8-85ca-66916db7974d.png"> <br/>
+Now nCube-Base2 create resources and upload sensing value. These sequences are displayed in serial monitor. <br/>
+
+## nCube-Base2 Data Query & Control
+
+### nCube-Base2 Sensing Values Query 
+To query sensing values, open [Mobius Resource Monitor](http://203.253.128.161:7575). <br/>
+
+<img width="600" src="https://user-images.githubusercontent.com/29790334/36409550-805952d4-164f-11e8-985d-20113924f3ac.png"> <br/>
+Type AE_NAME variable's value in Resource Path like picture above. <br/>
+And click start button. <br/>
+
+<img width="600" src="https://user-images.githubusercontent.com/29790334/36409708-7314b428-1650-11e8-91d8-eca956a366e0.png"> <br/>
+You can see the resource structure of the  nCube-Base2 application. <br/>
+
+<img width="600" src="https://user-images.githubusercontent.com/29790334/36409910-875f7016-1651-11e8-9a66-646409049dc0.png"> <br/>
+In each cnt, tvoc, temp, co2, sensing values uploaded.
+
+
+### nCube-Base2 RGB-LED Control
+To control RGB-LED, create cin on led cnt. <br/>
+
+<img width="600" src="https://user-images.githubusercontent.com/29790334/36410011-1d0c69a2-1652-11e8-8793-52853c3492ee.png"> <br/>
+Move your mouse on led cnt, and click right button, create. <br/>
+
+<img width="600" src="https://user-images.githubusercontent.com/29790334/36410013-1ebdd90c-1652-11e8-9939-420bf7d506a7.png"> <br/>
+Input number from 0 to 7 in Content(con), and click create button. <br/>
+
+<img width="600" src="https://user-images.githubusercontent.com/29790334/36410154-abfce8da-1652-11e8-8168-ebb44bf4aa8a.png"> <br/>
+Each Red, Green, Blue LED will turn on according to con value. <br/>
