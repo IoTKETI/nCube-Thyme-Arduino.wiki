@@ -18,7 +18,7 @@ pubsubclient/src 디렉토리 아래의 PubSubClient.h 파일을 열고, MQTT_MA
 
 ## 하드웨어
 ### 재료 목록
-* Adafruit Feather M0 1개
+* Adafruit Feather M0 WiFi with uFL 1개
 * 2.4GH Mini Flexible WiFi Antenna with uFL Connector 1개
 * CM1106 CO2 Sensor 1개
 * RGB 3Color LED 1개
