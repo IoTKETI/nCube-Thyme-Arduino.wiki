@@ -11,7 +11,7 @@
 * [PubSubClient](https://github.com/knolleary/pubsubclient) github page
 
 다음으로 다운로드 받은 라이브러리들을 nCube:Thyme for Arduino Libraries 디렉토리로 복사합니다. nCube:Thyme for Arduino Libraries는 아래 그림과 같이 배치됩니다. <br/>
-<img width="350" src="https://user-images.githubusercontent.com/29790334/36365344-7c281254-158c-11e8-8830-9701c6f391ca.png"> </br>
+<img width="350" src="https://user-images.githubusercontent.com/29790334/36411324-64309ec4-1658-11e8-9eb0-1f5b74a70594.png"> </br>
 
 pubsubclient/src 디렉토리 아래의 PubSubClient.h 파일을 열고, MQTT_MAX_PACKET_SIZE 변수의 값을 400으로 바꿉니다. <br/>
 <img width="250" src="https://user-images.githubusercontent.com/29790334/36524342-026032ee-17e9-11e8-8318-ec491b6e9223.png"> </br>
