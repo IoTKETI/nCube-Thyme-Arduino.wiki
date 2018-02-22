@@ -9,6 +9,9 @@
 - [nCube-Base2_KR](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki/nCube:Thyme-for-Arduino-Application-:-nCube-Base2-(Korean))
 - [nCube-Aqua_KR](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki/nCube:Thyme-for-Arduino-Application-:-nCube-Aqua-(Korean))
 
+# nCube:Thyme for Arduino OTA guide as following
+- [nCube:Thyme for Arduino OTA_KR](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki/nCube:Thyme-for-Arduino-OTA-(Korean))
+
 # nCube:Thyme for Arduino
 oneM2M IoT Application Entity running on Arduino zero
 
