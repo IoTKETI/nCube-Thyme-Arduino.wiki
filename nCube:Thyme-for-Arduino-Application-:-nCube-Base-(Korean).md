@@ -26,6 +26,7 @@ pubsubclient/src 디렉토리 아래의 PubSubClient.h 파일을 열고, MQTT_MA
 * Jumper Cable M/M 한 세트
 * USB Type-A to Micro-B Cable 1개
 * 5V 2A USB Micro-B Power Adaptor 1개
+
 ### [Adafruit Feather M0](https://www.adafruit.com/product/3010)
 <img width="450" src="https://user-images.githubusercontent.com/29790334/36253350-9cca8280-128a-11e8-885c-042dcf538d7b.png"> </br>
 - Cortex M0 processor
