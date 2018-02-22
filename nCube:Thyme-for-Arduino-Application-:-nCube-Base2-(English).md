@@ -19,7 +19,7 @@ Open PubSubClient.h under pubsubclient/src, edit MQTT_MAX_PACKET_SIZE variable's
 
 ## Hardware
 ### List of Materials
-* One Adafruit Feather M0
+* One Adafruit Feather M0 WiFi with uFL
 * One 2.4GH Mini Flexible WiFi Antenna with uFL Connector
 * One Adafruit CCS811 Air Quality Sensor
 * One RGB 3Color LED
