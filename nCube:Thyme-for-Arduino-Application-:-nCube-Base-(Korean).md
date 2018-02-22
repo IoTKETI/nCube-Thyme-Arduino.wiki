@@ -13,8 +13,19 @@
 다음으로 다운로드 받은 라이브러리들을 nCube:Thyme for Arduino Libraries 디렉토리로 복사합니다. nCube:Thyme for Arduino Libraries는 아래 그림과 같이 배치됩니다. <br/>
 <img width="350" src="https://user-images.githubusercontent.com/29790334/36365344-7c281254-158c-11e8-8830-9701c6f391ca.png"> </br>
 
+pubsubclient/src 디렉토리 아래의 PubSubClient.h 파일을 열고, MQTT_MAX_PACKET_SIZE 변수의 값을 400으로 바꿉니다. <br/>
+<img width="250" src="https://user-images.githubusercontent.com/29790334/36524342-026032ee-17e9-11e8-8318-ec491b6e9223.png"> </br>
 
 ## 하드웨어
+### 재료 목록
+* Adafruit Feather M0 1개
+* 2.4GH Mini Flexible WiFi Antenna with uFL Connector 1개
+* CM1106 CO2 Sensor 1개
+* RGB 3Color LED 1개
+* Bread Board 1개
+* Jumper Cable M/M 한 세트
+* USB Type-A to Micro-B Cable 1개
+* 5V 2A USB Micro-B Power Adaptor 1개
 ### [Adafruit Feather M0](https://www.adafruit.com/product/3010)
 <img width="450" src="https://user-images.githubusercontent.com/29790334/36253350-9cca8280-128a-11e8-885c-042dcf538d7b.png"> </br>
 - Cortex M0 processor
