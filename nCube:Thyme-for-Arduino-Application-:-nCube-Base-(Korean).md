@@ -53,7 +53,7 @@ pubsubclient/src 디렉토리 아래의 PubSubClient.h 파일을 열고, MQTT_MA
 ### nCube-Base Arudino sketch
 아래의 그림과 같이 lib/oneM2MClient/examples/nCube-Base 디렉토리에 있는 nCube-Base.ino Arduino sketch 예제 코드를 src 디렉토리에 복사합니다. <br/>
  <br/>
-<img width="350" src="https://user-images.githubusercontent.com/29790334/36366303-d4bea8e8-1590-11e8-8a1b-345ea0519d88.png">
+<img width="350" src="https://user-images.githubusercontent.com/29790334/36411327-66909444-1658-11e8-884a-c27091190f3b.png">
 
 ### nCube-Base Arduino sketch 업로드 & 실행
 <img width="400" src="https://user-images.githubusercontent.com/29790334/36412628-5e6d83de-165e-11e8-90b2-d0acbfd1ec4b.jpg"> <br/>
