@@ -15,6 +15,16 @@ Next, move these libraries to your arduino project libraries directory where is 
 
 
 ## Hardware
+### List of Materials
+* One Adafruit Feather M0
+* One 2.4GH Mini Flexible WiFi Antenna with uFL Connector
+* One CM1106 CO2 Sensor
+* One RGB 3Color LED
+* One Bread Board
+* A set of Jumper Cable M/M
+* One USB Type-A to Micro-B Cable
+* One 5V 2A USB Micro-B Power Adaptor
+
 ### [Adafruit Feather M0](https://www.adafruit.com/product/3010)
 <img width="450" src="https://user-images.githubusercontent.com/29790334/36253350-9cca8280-128a-11e8-885c-042dcf538d7b.png"> </br>
 - Cortex M0 processor
