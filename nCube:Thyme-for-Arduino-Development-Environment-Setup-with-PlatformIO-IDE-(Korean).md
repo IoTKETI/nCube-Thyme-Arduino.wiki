@@ -1,4 +1,4 @@
-# nCube:Thyme for Arduino Development Environment Setup
+# nCube:Thyme for Arduino Development Environment Setup with PlatformIO IDE
 아두이노 보드의 개발환경으로서 보통 Arduino IDE 또는, PlatformIO IDE가 사용된다.<br/>
 이중, PlatformIO IDE가 가지는 이점은 다음과 같다 : 
 - 400개 이상의 임베디드 보드 호환성. 
