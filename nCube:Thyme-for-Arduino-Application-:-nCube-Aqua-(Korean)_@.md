@@ -46,7 +46,7 @@ pubsubclient/src 디렉토리 아래의 PubSubClient.h 파일을 열고, MQTT_MA
 * 케이블 그랜드 3개
 * 어항 여과기 1개
 
-<img width="500" src="https://user-images.githubusercontent.com/29790334/36419957-c48261e0-1676-11e8-8f01-950865f274b4.png"> </br>
+<img width="500" src="https://user-images.githubusercontent.com/29790334/37507799-a837179a-2933-11e8-918a-0bcf8413398e.png"> </br>
 
 
 ### [Adafruit Feather M0](https://www.adafruit.com/product/3010)
