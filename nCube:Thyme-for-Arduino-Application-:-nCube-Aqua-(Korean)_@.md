@@ -156,6 +156,22 @@ temp가 create_cin 일 경우 Temperature 값을 읽어와 con 변수에 넣고 
 <br/>
 <img width="700" src="https://user-images.githubusercontent.com/29790334/37507499-1e3a9338-2932-11e8-8221-11b9d30b5ae6.png">
 
+ph가 create_cin 일 경우 PHSensor 값을 읽어와 con 변수에 넣고 출력합니다. <br/>
+<br/>
+<img width="700" src="https://user-images.githubusercontent.com/29790334/37507607-bd1037e2-2932-11e8-95d7-39405fca7dac.png">
+
+waterlevel가 create_cin 일 경우 WaterLevel 값을 읽어온 뒤 <br/>
+levelstatus가 HIGH(1)일 경우 Full, LOW(0)일 경우 Empty를 출력합니다.<br/>
+<br/>
+<img width="700" src="https://user-images.githubusercontent.com/29790334/37507632-ea7bf66c-2932-11e8-9653-6f91f0ac3a32.png">
+
+loop() 함수 내에 control_flag 조건문에 따라 Mobius로부터 받은 noti값에 따라 feeder와 led가 동작되도록 합니다. <br/>
+if(control_flag == 2)경우 feeder를 제어하며, noti_con이 1일 경우 feedFish(1)가 동작됩니다.<br/>
+if(control_flag == 3)경우 led를 제어하며, noti_con이 1일 경우 showLED()가 동작되고, <br/>
+1이외에 값이라면 stopLED()가 되어 LED가 꺼지게 됩니다.<br/>
+<br/>
+<img width="760" src="https://user-images.githubusercontent.com/29790334/37507702-4669c22e-2933-11e8-9476-227fed7aaaee.png">
+
 ### nCube-Aqua Arduino sketch 업로드 & 실행
 <img width="400" src="https://user-images.githubusercontent.com/29790334/36412628-5e6d83de-165e-11e8-90b2-d0acbfd1ec4b.jpg"> <br/>
 USB 케이블을 사용하여 Adafruit Feather M0 보드와 PC를 연결한다. <br/>
