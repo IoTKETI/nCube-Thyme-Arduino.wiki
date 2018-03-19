@@ -201,7 +201,7 @@ Type AE_NAME variable's value in Resource Path like picture above. <br/>
 And click start button. <br/>
 
 <img width="600" src="https://user-images.githubusercontent.com/29790334/36544825-beeb45ca-182a-11e8-8d4f-6d3518486616.png"> <br/>
-You can see the resource structure of the nCube-Aqua application. <br/>
+You can check the resource structure of the nCube-Aqua application. <br/>
 
 <img width="600" src="https://user-images.githubusercontent.com/29790334/36544827-c02abb46-182a-11e8-9b55-5f9dbfd2ad6a.png"> <br/>
 In Container(cnt), sensing values uploaded.
