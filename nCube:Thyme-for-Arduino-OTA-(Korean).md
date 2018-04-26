@@ -23,7 +23,7 @@ Software Version에는 현재 펌웨어 버전이 화면에 출력된다. <br/>
 
 <img width="700" alt="4" src="https://user-images.githubusercontent.com/29790334/36542185-710f45d8-1823-11e8-97e6-cbf6d9aa9e74.png"><br/>
 
-PlatformIO에서 업데이트 할 Arduino 소스 코드를 컴파일 하면 firmware.hex 파일은 .pioenvs / adafruit_feather_m0 디렉토리는 아래와 같이 생성됩니다. <br/>
+PlatformIO에서 업데이트 할 Arduino 소스 코드를 컴파일 하면 firmware.hex 파일은 .pioenvs / adafruit_feather_m0 디렉토리는 아래와 같이 생성된다. <br/>
 Load File의 우측에 있는 Open File 버튼을 클릭하여 .pioenvs / adafruit_feather_m0 디렉토리에 있는 firmware.hex를 선택한다.<br/>
   
 <img width="700" src="https://user-images.githubusercontent.com/29790334/36542195-761c1448-1823-11e8-8335-349d84a53278.png"><br/>
