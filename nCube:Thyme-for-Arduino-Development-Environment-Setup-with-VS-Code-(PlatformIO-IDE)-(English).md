@@ -1,0 +1,1 @@
+# nCube:Thyme for Arduino Development Environment Setup with VS Code (PlatformIO IDE) (English)
