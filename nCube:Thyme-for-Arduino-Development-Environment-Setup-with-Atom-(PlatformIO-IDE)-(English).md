@@ -1,4 +1,4 @@
-# nCube:Thyme for Arduino Development Environment Setup with PlatformIO IDE
+# nCube:Thyme for Arduino Development Environment Setup with Atom (PlatformIO IDE)
 The development environment available for the Arduino board is typically using the Arduino IDE  or installing the PlatformIO IDE in the Atom Editor.<br/>
 platformIO IDE has more advantages ad flow : 
 - The board manger supports more than 400 boards. 
