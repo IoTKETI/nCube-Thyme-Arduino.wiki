@@ -1,4 +1,4 @@
-# nCube:Thyme for Arduino - Application : nCube-Base2
+# nCube:Thyme for Arduino - Application : nCube-Air
 
 ## 개발환경 설정
 ### 통합 개발환경 설치 & nCube:Thyme for Arduino Libraries 다운로드
@@ -46,27 +46,27 @@ pubsubclient/src 디렉토리 아래의 PubSubClient.h 파일을 열고, MQTT_MA
 - RGB 3-color LED 보드는 R, G, B 핀의 입력에 따라 동작됩니다. 
 
 
-## nCube-Base2 응용 프로그램 개발
+## nCube-Air 응용 프로그램 개발
 
 ### 하드웨어 연결
 아래의 그림과 같이 Adafruit Feather M0 보드와 센서를 연결합니다. <br/>
 <img width="666" src="https://user-images.githubusercontent.com/29790334/32718856-ced02dbc-c8a1-11e7-8b73-051e48a732f4.png"> <br/>
 <img width="666" src="https://user-images.githubusercontent.com/29790334/36410155-adaf6ef0-1652-11e8-919f-82822c34480a.png">
 
-### nCube-Base2 Arudino sketch
-아래의 그림과 같이 lib/oneM2MClient/examples/nCube-Base2 디렉토리에 있는 nCube-Base2.ino Arduino sketch 예제 코드를 src 디렉토리에 복사합니다. <br/>
+### nCube-Air Arudino sketch
+아래의 그림과 같이 lib/oneM2MClient/examples/nCube-Air 디렉토리에 있는 nCube-Air.ino Arduino sketch 예제 코드를 src 디렉토리에 복사합니다. <br/>
  <br/>
 <img width="350" src="https://user-images.githubusercontent.com/29790334/36366303-d4bea8e8-1590-11e8-8a1b-345ea0519d88.png">
 
-### nCube-Base2 Arduino sketch 업로드 & 실행
+### nCube-Air Arduino sketch 업로드 & 실행
 <img width="400" src="https://user-images.githubusercontent.com/29790334/36412628-5e6d83de-165e-11e8-90b2-d0acbfd1ec4b.jpg"> <br/>
 USB 케이블을 사용하여 Adafruit Feather M0 보드와 PC를 연결합니다. <br/>
 
 <img width="400" src="https://user-images.githubusercontent.com/29790334/36366447-80c10b7c-1591-11e8-9b4e-ba9b35d92b52.png"> <br/>
-nCube-Base2.ino Arduino sketch 예제 코드를 컴파일 및 업로드 하기위해 PlatformIO 툴바에서 Upload 버튼을 클릭합니다. <br/>
+nCube-Air.ino Arduino sketch 예제 코드를 컴파일 및 업로드 하기위해 PlatformIO 툴바에서 Upload 버튼을 클릭합니다. <br/>
 
 <img width="400" src="https://user-images.githubusercontent.com/29790334/36366448-810362a6-1591-11e8-87e9-758df719d3eb.png"> <br/>
-nCube-Base2 응용 프로그램의 실행 여부를 확인하기 위해 시리얼 모니터를 사용합니다.<br/>
+nCube-Air 응용 프로그램의 실행 여부를 확인하기 위해 시리얼 모니터를 사용합니다.<br/>
 PlatformIO 툴바에서 시리얼 모니터 버튼을 클릭합니다. <br/>
 
 <img width="600" src="https://user-images.githubusercontent.com/29790334/36372675-0ea0cd62-15a9-11e8-8122-96af873058ab.png"> <br/>
@@ -77,24 +77,24 @@ PlatformIO 툴바에서 시리얼 모니터 버튼을 클릭합니다. <br/>
 Network Name 아래에는 연결할 AP의 SSID를 입력하고, Pass phrase 아래에는 AP의 패스워드를 입력한 후 connect 버튼을 클릭합니다. <br/>
 
 <img width="600" src="https://user-images.githubusercontent.com/29790334/36375658-745348e2-15b3-11e8-85ca-66916db7974d.png"> <br/>
-WiFi를 연결하면 nCube-Base2가 리소스를 생성하고 센서의 센싱 값을 업로드합니다. 결과는 시리얼 모니터로 확인할 수 있습니다. <br/>
+WiFi를 연결하면 nCube-Air가 리소스를 생성하고 센서의 센싱 값을 업로드합니다. 결과는 시리얼 모니터로 확인할 수 있습니다. <br/>
 
-## nCube-Base2 데이터 조회 & 제어
+## nCube-Air 데이터 조회 & 제어
 
-### nCube-Base2 센서 데이터 조회 
+### nCube-Air 센서 데이터 조회 
 센서의 데이터를 조회하기 위해, [Mobius Resource Monitor](http://203.253.128.161:7575)를 엽니다. <br/>
 
 <img width="600" src="https://user-images.githubusercontent.com/29790334/36409550-805952d4-164f-11e8-985d-20113924f3ac.png"> <br/>
 위 그림과 같이 Resource Path에 변수 AE_NAME의 값을 입력하고 Start 버튼을 클릭합니다. <br/>
 
 <img width="600" src="https://user-images.githubusercontent.com/29790334/36409708-7314b428-1650-11e8-91d8-eca956a366e0.png"> <br/>
-위 그림은 조회된 nCube-Base2 응용 프로그램의 리소스 구조입니다. <br/>
+위 그림은 조회된 nCube-Air 응용 프로그램의 리소스 구조입니다. <br/>
 
 <img width="600" src="https://user-images.githubusercontent.com/29790334/36409910-875f7016-1651-11e8-9a66-646409049dc0.png"> <br/>
 각각의 Container(cnt)에 tvoc, temp, co2의 센싱 값이 업로드됩니다.
 
 
-### nCube-Base2 RGB-LED Control
+### nCube-Air RGB-LED Control
 RGB-LED를 제어하기 위해 led cnt에 Content-Instance(cin)을 생성합니다. <br/>
 
 <img width="600" src="https://user-images.githubusercontent.com/29790334/36410011-1d0c69a2-1652-11e8-8793-52853c3492ee.png"> <br/>
