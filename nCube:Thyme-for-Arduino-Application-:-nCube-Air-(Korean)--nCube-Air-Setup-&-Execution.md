@@ -1,5 +1,5 @@
 # nCube-Air Setup & Execution
-## nCube-Air Source Code Setup
+## 1. nCube-Air Source Code Setup
 <img width="350" src="https://user-images.githubusercontent.com/29790334/51324185-65237e00-1aad-11e9-92fd-a42a94bf16d8.png"> <br>
 lib/OneM2MClient/examples/nCube-Air 디렉토리에 있는 nCube-Air.ino 소스 코드를 src 디렉토리에 복사하고, <br> 
 기존 src 디렉토리에 main.cpp 파일을 삭제한다. <br><br>
@@ -20,7 +20,7 @@ const uint16_t MOBIUS_MQTT_BROKER_PORT = 1883;
 위의 예제 처럼 `air1`에서 자신만의 AE 이름으로 바꾸어준다.<br>
 
 
-## nCube-Air Source Code Upload
+## 2. nCube-Air Source Code Upload
 <img width="400" src="https://user-images.githubusercontent.com/29790334/36412628-5e6d83de-165e-11e8-90b2-d0acbfd1ec4b.jpg"> <br/>
 USB 케이블을 사용하여 Adafruit Feather M0 보드와 PC를 연결한다. <br><br>
 
@@ -30,7 +30,7 @@ PlatformIO IDE 버튼을 누르고, PROJECT TASKS탭의 Upload 버튼을 클릭�
 업로드가 모두 완료되고 난 뒤에 SUCCESS 메시지가 나타난다. <br><br>
 
 
-## nCube-Air Execution
+## 3. nCube-Air Execution
 <img width="800" src="https://user-images.githubusercontent.com/29790334/51326304-2e9c3200-1ab2-11e9-8535-c3d7f7350ba7.png"> <br/>
 nCube-Air 응용 프로그램의 실행 상태와 WiFi 연결에 필요한 정보를 얻기 위해 시리얼 모니터를 사용한다.<br/>
 VS Code의 왼쪽 사이드바에서 PlatformIO IDE 버튼을 누르고, PROJECT TASKS탭의 Monitor 버튼을 클릭한다.<br><br>
