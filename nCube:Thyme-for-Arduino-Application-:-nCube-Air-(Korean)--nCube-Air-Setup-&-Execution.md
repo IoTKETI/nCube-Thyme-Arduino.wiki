@@ -33,7 +33,7 @@ PlatformIO IDE 버튼을 누르고, PROJECT TASKS탭의 Upload 버튼을 클릭�
 ## 3. nCube-Air Execution
 <img width="800" src="https://user-images.githubusercontent.com/29790334/51326304-2e9c3200-1ab2-11e9-8535-c3d7f7350ba7.png"> <br/>
 nCube-Air 응용 프로그램의 실행 상태와 WiFi 연결에 필요한 정보를 얻기 위해 시리얼 모니터를 사용한다.<br/>
-VS Code의 왼쪽 사이드바에서 PlatformIO IDE 버튼을 누르고, PROJECT TASKS탭의 Monitor 버튼을 클릭한다.<br><br>
+VS Code의 왼쪽 사이드바에서 PlatformIO IDE 버튼을 누르고, PROJECT TASKS탭의 Monitor 버튼을 클릭한다.<br>
 
 <img width="350" src="https://user-images.githubusercontent.com/29790334/51327226-3230b880-1ab4-11e9-9b4e-f640ef93f7c3.png"> <br/>
 랩탑 또는 스마트폰의 WiFi를 이용하여 `wifi101-XXXX`로 검색되는 WiFi AP에 연결한다. <br><br>
