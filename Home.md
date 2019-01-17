@@ -1,32 +1,20 @@
-# Development Environment Setup guide as following
-- [nCube:Thyme for Arduino Development Environment Setup with Arduino IDE guide_EN](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki/nCube:Thyme-for-Arduino-Development-Environment-Setup-with-Arduino-IDE-(English))<br/>
-- [nCube:Thyme for Arduino Development Environment Setup with Arduino IDE guide_KR](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki/nCube:Thyme-for-Arduino-Development-Environment-Setup-with-Arduino-IDE-(Korean))<br/>
-- [nCube:Thyme for Arduino Development Environment Setup with Atom (PlatformIO IDE) guide_EN](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki/nCube:Thyme-for-Arduino-Development-Environment-Setup-with-Atom-(PlatformIO-IDE)-(English))<br/>
-- [nCube:Thyme for Arduino Development Environment Setup with Atom (PlatformIO IDE) guide_KR](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki/nCube:Thyme-for-Arduino-Development-Environment-Setup-with-Atom-(PlatformIO-IDE)-(Korean))<br/>
-- [nCube:Thyme for Arduino Development Environment Setup with VS Code (PlatformIO IDE) guide_EN](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki/nCube:Thyme-for-Arduino-Development-Environment-Setup-with-VS-Code-(PlatformIO-IDE)-(English))
-
-# Application Development guide as following
-
-- [nCube-Base_EN](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki/nCube:Thyme-for-Arduino-Application-:-nCube-Base-(English))
-- [nCube-Air_EN](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki/nCube:Thyme-for-Arduino-Application-:-nCube-Air-(English))
-- [nCube-Aqua_EN](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki/nCube:Thyme-for-Arduino-Application-:-nCube-Aqua-(English))
-- [nCube-Base_KR](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki/nCube:Thyme-for-Arduino-Application-:-nCube-Base-(Korean))
-- [nCube-Air_KR](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki/nCube:Thyme-for-Arduino-Application-:-nCube-Air-(Korean))
-- [nCube-Aqua_KR](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki/nCube:Thyme-for-Arduino-Application-:-nCube-Aqua-(Korean))
-
-# nCube:Thyme for Arduino OTA guide as following
-- [nCube:Thyme for Arduino OTA_KR](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki/nCube:Thyme-for-Arduino-OTA-(Korean))
-
 # nCube:Thyme for Arduino
-oneM2M IoT Application Entity running on Arduino zero
+nCube:Thyme for Arduino는 oneM2M IoT 표준의 AE(Application Entity)를 아두이노를 사용하여 구현한 것이다. <br>
+nCube:Thyme for Arduino의 개발 언어는 C++이며, 통신은 MQTT 프로토콜을 사용한다. <br>
+전자부품연구원의 oneM2M IoT 표준의 CSE(Common Service Entity, 사물인터넷 서비스 플랫폼)인 [Mobius](https://github.com/IoTKETI/Mobius)와 oneM2M 표준에 정의된 Mca reference point를 통해 연결된다. <br>
 
-## Introduction
-nCube:Thyme for Arduino is a light version nCube for arduino devices.</br>
-The project name: "nCube-Mint". nCube-Mint is a type of AE(oneM2M Resource Type) in software level. 
 
-## Hardware
-- Arduino Zero + WiFi Module or [Adafruit Feather M0 WiFi Board](https://www.adafruit.com/product/3061)
+# nCube-Air
+본 문서는 nCube:Thyme for Arduino를 바탕으로 하는 어플리케이션인 nCube-Air의 개발을 위한 과정을 설명한다. <br>
+nCube-Air를 사용하여 대기의 질(TVOC, CO2 농도)를 측정하여 Mobius IoT 서비스 플랫폼으로 전송할 수 있다. <br>
+또한, RGB-LED 제어를 통해 아두이노화 액추에이터를 사용한 사물인터넷 서비스의 예제를 제시한다. <br>
 
-<div align="left">
-<img src="https://user-images.githubusercontent.com/29790334/28243934-48f4f748-6a16-11e7-9c2c-42c0f320ca76.png" width="400">
-</div>
+본 문서를 통해 개발환경의 구성부터, 아두이노와 센서의 연결, nCube-Air 실행, 데이터 조회 및 LED 제어를 할 수 있다. <br>
+
+# 문서의 구성
+본 문서는 다음과 같이 구성되어있다.
+1. [Indroduction](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki)
+2. [Development Environment Setup]
+3. [Board & Sensors Setup]
+4. [nCube-Air Execution]
+5. [Data Retrieve & LED Control]
