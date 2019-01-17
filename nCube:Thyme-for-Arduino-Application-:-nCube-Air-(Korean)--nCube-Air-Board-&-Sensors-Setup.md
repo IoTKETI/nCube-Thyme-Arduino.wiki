@@ -28,5 +28,5 @@
 
 ## 3. nCube-Air Board & Sensors Connection
 아래의 그림과 같이 Adafruit Feather M0 보드와 CCS811 Air Quality Sensor, RGB-LED를 연결한다. <br/>
-<img width="666" src="https://user-images.githubusercontent.com/29790334/32718856-ced02dbc-c8a1-11e7-8b73-051e48a732f4.png"> <br/>
+<img width="666" src="https://user-images.githubusercontent.com/29790334/50813866-13ffe580-135b-11e9-9857-341dc10bdafc.png"> <br/>
 <img width="666" src="https://user-images.githubusercontent.com/29790334/36410155-adaf6ef0-1652-11e8-919f-82822c34480a.png">
