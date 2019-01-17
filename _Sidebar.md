@@ -1,5 +1,5 @@
 1. [Indroduction](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki)
-2. [Development Environment Setup]
+2. [Development Environment Setup](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki/nCube:Thyme-for-Arduino-Development-Environment-Setup-with-VS-Code-(PlatformIO-IDE)-(Korean))
 3. [Board & Sensors Setup]
 4. [nCube:Thyme for Arduino Setup]
 5. [Data Retrieve & LED Control]
