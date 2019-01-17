@@ -1,4 +1,4 @@
-# Board & Sensors Setup
+# nCube-Air Board & Sensors Setup
 ## Board와 Sensors 및 준비물
 <img width="600" src="https://user-images.githubusercontent.com/29790334/51322505-f8a68000-1aa8-11e9-819b-edd72003af24.jpeg"> <br>
 * Adafruit Feather M0 WiFi 1개
