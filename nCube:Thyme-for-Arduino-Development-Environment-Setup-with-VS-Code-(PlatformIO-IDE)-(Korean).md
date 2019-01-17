@@ -6,9 +6,9 @@ PlatformIO IDE를 사용함으로써 취할 수 있는 장점들은 다음과 �
 - 라이브러리 매니저
 - intelligence code completion과 smart code linter
 
-## VS Code and PlatformIO IDE installation
+## 1. VS Code and PlatformIO IDE installation
 
-### VS Code installation
+### 1.1. VS Code installation
 VS Code는 Microsoft 사에 의해 개발되었으며, 무료로 제공되는 코드 편집기이며, <br>
 VS Code 내에서 제공되는 마켓플레이스에서 확장 패키지를 설치함으로써 기능을 확장시킬 수 있다. <br><br>
 
@@ -21,7 +21,7 @@ VS Code installer를 실행시켜 VS Code를 설치한다.
 <img width="900" src="https://user-images.githubusercontent.com/29790334/51315165-defb3d80-1a94-11e9-9c36-83f07ac1410f.png"> <br>
 설치가 끝난 뒤에 VS Code를 실행한 모습이다.
 
-### PlatformIO IDE installation
+### 1.2. PlatformIO IDE installation
 <img width="900" src="https://user-images.githubusercontent.com/29790334/51315589-d22b1980-1a95-11e9-8da7-1c8909dc65a6.png"> <br>
 VS Code의 왼쪽 사이드바의 5번째 버튼을 클릭하여 마켓플레이스를 띄우고, <br>
 'PlatformIO IDE'를 검색하여 PlatformIO IDE 확장기능을 선책하여 클릭하고, <br>
@@ -37,9 +37,9 @@ PlatformIO IDE가 추가적으로 필요한 패키지를 자동으로 설치하�
 VS Code가 재실행 된 이후에 PlatformIO IDE버튼이 추가되며, PlatformIO IDE의 홈 화면이 나타난다. <br><br>
 
 
-## nCube:Thyme for Arduino application development environment setup
+## 2. nCube:Thyme for Arduino application development environment setup
 
-### New nCube:Thyme for Arduino Project Creation
+### 2.1. New nCube:Thyme for Arduino Project Creation
 <img width="900" src="https://user-images.githubusercontent.com/29790334/51320682-fb52a680-1aa3-11e9-8192-adad3e5128e6.png"> <br> 
 New Project 버튼을 클릭한다. <br><br> 
 
@@ -52,7 +52,7 @@ Name에는 원하는 프로젝트 이름을, Board에는 'Adafruit Feather M0'�
 <img width="900" src="https://user-images.githubusercontent.com/29790334/51320678-f857b600-1aa3-11e9-9a35-bf5df52c03ec.png"><br>
 위의 그림과 같이 프로젝트 폴더가 열림을 알 수 있으며, 아두이노를 동작시키는 main.cpp 파일이 src 폴더 아래에 있음을 확인할 수 있다. <br><br>
 
-### nCube:Thyme for Arduino libraries download and import
+### 2.2. nCube:Thyme for Arduino libraries download and import
 <img width="900" src="https://user-images.githubusercontent.com/29790334/36254551-dd4c67ca-128e-11e8-81b0-553706595699.png"> <br/>
 https://github.com/IoTKETI/nCube-Thyme-Arduino 링크에서 nCbue:Thyme for Arduino 라이브러리들을 다운로드 받고, <br/>
 압축을 풀어준다. <br><br>
