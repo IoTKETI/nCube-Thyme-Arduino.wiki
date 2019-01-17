@@ -4,7 +4,6 @@ nCube:Thyme for Arduino는 oneM2M IoT 표준의 AE(Application Entity)를 아두
 nCube:Thyme for Arduino는 전자부품연구원의 oneM2M IoT 표준의 CSE(Common Service Entity, 사물인터넷 서비스 플랫폼)인 [Mobius](https://github.com/IoTKETI/Mobius)와 oneM2M 표준에 정의된 Mca reference point를 통해 연결되며, <br>
 센서 데이터 측정 및 업로드와 사용자의 명령에 따른 액추에이터의 동작을 할 수 있다. <br>
 
-
 # nCube-Air
 본 문서는 nCube:Thyme for Arduino를 바탕으로 하는 어플리케이션인 nCube-Air의 개발을 위한 과정을 설명한다. <br>
 nCube-Air를 사용하여 대기의 질(TVOC, CO2 농도)를 측정하여 Mobius IoT 서비스 플랫폼으로 전송할 수 있다. <br>
@@ -16,6 +15,6 @@ nCube-Air를 사용하여 대기의 질(TVOC, CO2 농도)를 측정하여 Mobius
 본 문서는 다음과 같이 구성되어있다.
 1. [Indroduction](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki)
 2. [Development Environment Setup](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki/nCube:Thyme-for-Arduino-Development-Environment-Setup-with-VS-Code-(PlatformIO-IDE)-(Korean))
-3. [Board & Sensors Setup](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki/nCube:Thyme-for-Arduino-Application-:-nCube-Air-(Korean)--Board-&-Sensors-Setup)
+3. [nCube-Air Board & Sensors Setup](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki/nCube:Thyme-for-Arduino-Application-:-nCube-Air-(Korean)--nCube-Air-Board-&-Sensors-Setup)
 4. [nCube-Air Setup & Execution](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki/nCube:Thyme-for-Arduino-Application-:-nCube-Air-(Korean)--nCube-Air-Setup-&-Execution)
-5. [Data Retrieve & LED Control]
+5. [nCube-Air Data Retrieve & LED Control](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki/nCube:Thyme-for-Arduino-Application-:-nCube-Air-(Korean)--nCube-Air-Data-Retrieve-&-LED-Control)
