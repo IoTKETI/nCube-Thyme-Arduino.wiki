@@ -1,5 +1,5 @@
 # nCube-Air Board & Sensors Setup
-## Board와 Sensors 및 준비물
+## 1. Board와 Sensors 및 준비물
 <img width="600" src="https://user-images.githubusercontent.com/29790334/51322505-f8a68000-1aa8-11e9-819b-edd72003af24.jpeg"> <br>
 * Adafruit Feather M0 WiFi 1개
 * Adafruit CCS811 Air Quality Sensor 1개
@@ -8,7 +8,7 @@
 * Jumper Cable M/M 한 세트
 * USB Type-A to Micro-B Cable 1개 <br>
 
-## Board와 Sensors 개요
+## 2. Board와 Sensors 개요
 ### [Adafruit Feather M0](https://www.adafruit.com/product/3010)
 <img width="450" src="https://user-images.githubusercontent.com/29790334/36253350-9cca8280-128a-11e8-885c-042dcf538d7b.png"> </br>
 - Cortex M0 processor
@@ -26,7 +26,7 @@
 - RGB 3-color LED의 LED들은 각각의 R, G, B핀의 전원 입력에 따라 점멸
 
 
-## nCube-Air Board & Sensors Connection
+## 3. nCube-Air Board & Sensors Connection
 아래의 그림과 같이 Adafruit Feather M0 보드와 CCS811 Air Quality Sensor, RGB-LED를 연결한다. <br/>
 <img width="666" src="https://user-images.githubusercontent.com/29790334/32718856-ced02dbc-c8a1-11e7-8b73-051e48a732f4.png"> <br/>
 <img width="666" src="https://user-images.githubusercontent.com/29790334/36410155-adaf6ef0-1652-11e8-919f-82822c34480a.png">
