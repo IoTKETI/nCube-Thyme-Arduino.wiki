@@ -1,6 +1,6 @@
 # nCube:Thyme for Arduino
 nCube:Thyme for Arduino는 oneM2M IoT 표준의 AE(Application Entity)를 아두이노를 사용하여 구현한 것이다. <br>
-nCube:Thyme for Arduino의 개발 언어는 C++이며, 통신은 MQTT 프로토콜을 사용한다. <br>
+nCube:Thyme for Arduino의 개발 언어는 C++이며, MQTT 프로토콜을 사용하여 사물인터넷 서비스 플랫폼과 연결된다. <br>
 전자부품연구원의 oneM2M IoT 표준의 CSE(Common Service Entity, 사물인터넷 서비스 플랫폼)인 [Mobius](https://github.com/IoTKETI/Mobius)와 oneM2M 표준에 정의된 Mca reference point를 통해 연결된다. <br>
 
 
