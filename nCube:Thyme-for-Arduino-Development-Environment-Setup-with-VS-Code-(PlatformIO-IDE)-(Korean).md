@@ -9,8 +9,8 @@ PlatformIO IDE를 사용함으로써 취할 수 있는 장점들은 다음과 �
 ## 1. VS Code and PlatformIO IDE installation
 
 ### 1.1. VS Code installation
-VS Code는 Microsoft 사에 의해 개발되었으며, 무료로 제공되는 코드 편집기이며, <br>
-VS Code 내에서 제공되는 마켓플레이스에서 확장 패키지를 설치함으로써 기능을 확장시킬 수 있다. <br><br>
+VS Code는 Microsoft 사에 의해 개발되었으며, 무료로 제공되는 코드 편집기이다. <br>
+VS Code 내에서 제공되는 마켓플레이스에서 확장 패키지를 설치함으로써 기능 확장이 가능하다. <br><br>
 
 <img width="900" src="https://user-images.githubusercontent.com/29790334/49563150-ee4d7e00-f961-11e8-872e-e19275550ccd.png"> <br>
 [VS Code official web site](https://code.visualstudio.com)에서 OS에 맞는 VS Code를 다운로드 받고 설치할 수 있다. <br><br>
