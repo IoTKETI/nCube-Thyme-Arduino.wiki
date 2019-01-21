@@ -6,13 +6,6 @@ PlatformIO IDE를 사용함으로써 취할 수 있는 장점들은 다음과 �
 - 라이브러리 매니저
 - intelligence code completion과 smart code linter
 
-## Contents
-1. [Indroduction](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki)
-2. ***[Development Environment Setup](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki/nCube:Thyme-for-Arduino-Development-Environment-Setup-with-VS-Code-(PlatformIO-IDE)-(Korean))***
-3. [nCube-Air Board & Sensors Setup](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki/nCube:Thyme-for-Arduino-Application-:-nCube-Air-(Korean)--nCube-Air-Board-&-Sensors-Setup)
-4. [nCube-Air Setup & Execution](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki/nCube:Thyme-for-Arduino-Application-:-nCube-Air-(Korean)--nCube-Air-Setup-&-Execution)
-5. [nCube-Air Data Retrieve & LED Control](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki/nCube:Thyme-for-Arduino-Application-:-nCube-Air-(Korean)--nCube-Air-Data-Retrieve-&-LED-Control)
-
 ## 1. VS Code and PlatformIO IDE installation
 
 ### 1.1. VS Code installation
@@ -70,4 +63,13 @@ https://github.com/IoTKETI/nCube-Thyme-Arduino 링크에서 nCbue:Thyme for Ardu
 <img width="900" src="https://user-images.githubusercontent.com/29790334/51321368-e7a83f80-1aa5-11e9-8aa1-4581c17fab34.png"> <br>
 VS Code의 사이드바에 있는 PlatformIO IDE 아이콘을 클릭하고, QUICK ACCESS메뉴의 Libraries메뉴를 클릭한다. <br>
 Libraries 메뉴의 Registry 탭에서 `ArduinoJson` `WiFi101` 두 라이브러리를 검색하고 설치한다. <br>
-<img width="600" src="https://user-images.githubusercontent.com/29790334/51321360-e414b880-1aa5-11e9-8f77-dd9177013be7.png"> <br>
+<img width="600" src="https://user-images.githubusercontent.com/29790334/51321360-e414b880-1aa5-11e9-8f77-dd9177013be7.png"> <br><br>
+
+
+
+## Contents
+1. [Indroduction](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki)
+2. ***[Development Environment Setup](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki/nCube:Thyme-for-Arduino-Development-Environment-Setup-with-VS-Code-(PlatformIO-IDE)-(Korean))***
+3. [nCube-Air Board & Sensors Setup](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki/nCube:Thyme-for-Arduino-Application-:-nCube-Air-(Korean)--nCube-Air-Board-&-Sensors-Setup)
+4. [nCube-Air Setup & Execution](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki/nCube:Thyme-for-Arduino-Application-:-nCube-Air-(Korean)--nCube-Air-Setup-&-Execution)
+5. [nCube-Air Data Retrieve & LED Control](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki/nCube:Thyme-for-Arduino-Application-:-nCube-Air-(Korean)--nCube-Air-Data-Retrieve-&-LED-Control)
