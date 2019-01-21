@@ -23,44 +23,48 @@ VS Code installer를 실행시켜 VS Code를 설치한다.
 
 ### 1.2. PlatformIO IDE installation
 <img width="900" src="https://user-images.githubusercontent.com/29790334/51315589-d22b1980-1a95-11e9-8da7-1c8909dc65a6.png"> <br>
-VS Code의 왼쪽 사이드바의 5번째 버튼을 클릭하여 마켓플레이스를 띄우고, <br>
-'PlatformIO IDE'를 검색하여 PlatformIO IDE 확장기능을 선책하여 클릭하고, <br>
+VS Code의 왼쪽 사이드바의 5번째 버튼을 클릭하여 마켓플레이스를 열고, <br>
+'PlatformIO IDE'를 검색하여 PlatformIO IDE 확장기능을 클릭하고, <br>
 Install 버튼을 눌러 PlatformIO IDE를 설치한다. <br><br>
 
 <img width="900" src="https://user-images.githubusercontent.com/29790334/51315747-406fdc00-1a96-11e9-8881-571db32614a8.png"> <br>
 PlatformIO IDE 확장기능의 설치가 끝난 이후에 Reload 버튼이 보이면 이 버튼을 눌러 VS Code를 재실행 시킨다. <br><br>
 
-<img width="900" src="https://user-images.githubusercontent.com/29790334/51316185-3ac6c600-1a97-11e9-90fc-d81ba54b4a81.png"> <br>
-PlatformIO IDE가 추가적으로 필요한 패키지를 자동으로 설치하며, 'Please restart VSCode'라는 문구가 나타났을 때 VS Code를 재실행 한다. <br><br>
+<img width="800" src="https://user-images.githubusercontent.com/29790334/51316185-3ac6c600-1a97-11e9-90fc-d81ba54b4a81.png"> <br>
+VS Code가 재실행 된 뒤에 PlatformIO IDE가 추가적으로 필요한 패키지를 자동으로 설치하며, <br>
+'Please restart VSCode'라는 문구가 나타났을 때 다시 VS Code를 재실행한다. <br><br>
 
-<img width="900" src="https://user-images.githubusercontent.com/29790334/51316431-00a9f400-1a98-11e9-9cb0-7e3acc2b8d79.png"> <br>
-VS Code가 재실행 된 이후에 PlatformIO IDE버튼이 추가되며, PlatformIO IDE의 홈 화면이 나타난다. <br><br>
+<img width="800" src="https://user-images.githubusercontent.com/29790334/51316431-00a9f400-1a98-11e9-9cb0-7e3acc2b8d79.png"> <br>
+VS Code가 재실행 된 이후에 VS Code의 사이드바에 PlatformIO IDE버튼이 추가되며, PlatformIO IDE의 홈 화면이 나타난다. <br><br>
 
 
 ## 2. nCube:Thyme for Arduino application development environment setup
 
 ### 2.1. New nCube:Thyme for Arduino Project Creation
-<img width="900" src="https://user-images.githubusercontent.com/29790334/51320682-fb52a680-1aa3-11e9-8192-adad3e5128e6.png"> <br> 
-New Project 버튼을 클릭한다. <br><br> 
+<img width="800" src="https://user-images.githubusercontent.com/29790334/51320682-fb52a680-1aa3-11e9-8192-adad3e5128e6.png"> <br> 
+PlatformIO IDE의 홈 화면에서 New Project 버튼을 클릭한다. <br><br> 
 
-<img width="500" src="https://user-images.githubusercontent.com/29790334/51320684-fd1c6a00-1aa3-11e9-89a0-2b8940d9a7ec.png"> <br> 
-Name에는 원하는 프로젝트 이름을, Board에는 'Adafruit Feather M0'를, Framework에는 Arduino로 설정한 뒤 Finish버튼을 누른다. <br><br>
+<img width="500" src="https://user-images.githubusercontent.com/29790334/51453656-077c8380-1d84-11e9-9414-c8bd0cf590a8.png"> <br> 
+Name에는 원하는 프로젝트 이름을, Board에는 'Adafruit Feather M0'를, Framework에는 'Arduino'로 설정한다. <br><br>
 
-<img width="900" src="https://user-images.githubusercontent.com/29790334/51320689-fee62d80-1aa3-11e9-8326-39c19d5202e0.png"><br/>
-프로젝트 생성이 완료된 이후에, VS Code의 File탭의 Open Folder메뉴를 선택하고 위에서 생성한 프로젝트의 폴더를 선택하여 열어준다. <br/><br/>
+<img width="500" src="https://user-images.githubusercontent.com/29790334/51453657-077c8380-1d84-11e9-86fe-f7e32ca55cae.png"> <br> 
+Location의 Use default location을 해제하고, 원하는 프로젝트 폴더 생성 장소를 선택한 뒤에 Finish버튼을 누른다. <br><br>
 
-<img width="900" src="https://user-images.githubusercontent.com/29790334/51320678-f857b600-1aa3-11e9-9a35-bf5df52c03ec.png"><br>
+<img width="800" src="https://user-images.githubusercontent.com/29790334/51453704-50343c80-1d84-11e9-8d0a-0749cd18071d.png"><br/>
+프로젝트 생성이 완료된 이후에, VS Code의 File탭의 Open Folder메뉴를 선택하고 위에서 생성한 프로젝트의 폴더를 선택하여 열어준다. <br><br>
+
+<img width="800" src="https://user-images.githubusercontent.com/29790334/51453750-925d7e00-1d84-11e9-9cac-35e22c2f8b43.png"><br>
 위의 그림과 같이 프로젝트 폴더가 열림을 알 수 있으며, 아두이노를 동작시키는 main.cpp 파일이 src 폴더 아래에 있음을 확인할 수 있다. <br><br>
 
 ### 2.2. nCube:Thyme for Arduino libraries download and import
-<img width="900" src="https://user-images.githubusercontent.com/29790334/36254551-dd4c67ca-128e-11e8-81b0-553706595699.png"> <br/>
+<img width="800" src="https://user-images.githubusercontent.com/29790334/36254551-dd4c67ca-128e-11e8-81b0-553706595699.png"> <br/>
 https://github.com/IoTKETI/nCube-Thyme-Arduino 링크에서 nCbue:Thyme for Arduino 라이브러리들을 다운로드 받고, <br/>
 압축을 풀어준다. <br><br>
 
 <img width="350" src="https://user-images.githubusercontent.com/29790334/49565826-e72b6d80-f96b-11e8-9a23-babfe2eccefa.png"> <br/>
 압축을 풀어 나온 라이브러리 폴더들을 생성한 프로젝트 폴더의 lib 폴더 내로 복사한다. <br><br>
 
-<img width="900" src="https://user-images.githubusercontent.com/29790334/51321368-e7a83f80-1aa5-11e9-8aa1-4581c17fab34.png"> <br>
+<img width="800" src="https://user-images.githubusercontent.com/29790334/51321368-e7a83f80-1aa5-11e9-8aa1-4581c17fab34.png"> <br>
 VS Code의 사이드바에 있는 PlatformIO IDE 아이콘을 클릭하고, QUICK ACCESS메뉴의 Libraries메뉴를 클릭한다. <br>
 Libraries 메뉴의 Registry 탭에서 `ArduinoJson` `WiFi101` 두 라이브러리를 검색하고 설치한다. <br>
 <img width="600" src="https://user-images.githubusercontent.com/29790334/51321360-e414b880-1aa5-11e9-8f77-dd9177013be7.png"> <br><br>
