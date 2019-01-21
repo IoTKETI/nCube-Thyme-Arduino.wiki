@@ -15,7 +15,7 @@ nCube:Thyme for Arduino는 `Arduino Zero + WiFi Mobule` 또는 `Adafruit Feather
 # nCube-Air
 본 문서는 nCube:Thyme for Arduino를 바탕으로 하는 어플리케이션인 nCube-Air의 개발을 위한 과정을 설명한다. <br>
 nCube-Air를 사용하여 대기의 질(TVOC, CO2, Temperature)을 측정하여 Mobius IoT 서비스 플랫폼으로 전송할 수 있다. <br>
-또한, RGB-LED 제어를 통해 아두이노화 액추에이터를 사용한 사물인터넷 서비스의 예제를 제시한다. <br>
+또한, RGB-LED 제어를 통해 아두이노와 액추에이터를 사용한 사물인터넷 서비스의 예제를 제시한다. <br>
 
 본 문서를 통해 개발환경의 구성부터, 아두이노와 센서의 연결, nCube-Air 실행, 데이터 조회 및 LED 제어를 할 수 있다. <br>
 
