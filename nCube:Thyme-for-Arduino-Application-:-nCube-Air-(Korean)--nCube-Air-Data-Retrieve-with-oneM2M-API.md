@@ -1,4 +1,4 @@
-# nCube-Air Data Retrieve with RESTful API
+# nCube-Air Data Retrieve with oneM2M API
 
 ## 1. oneM2M-API-Testing importing to Postman 
 [oneM2M API](https://github.com/IoTKETI/oneM2M-API-Testing)를 이용하면, oneM2M Resource Monitor for Mobius를 이용하는 것 보다 더욱 다양한 조건을 이용하여 nCube-Air가 Mobius에 생성한 데이터를 조회하는것이 가능하다. <br><br>
