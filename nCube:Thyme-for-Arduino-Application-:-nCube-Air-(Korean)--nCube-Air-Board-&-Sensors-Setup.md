@@ -33,7 +33,7 @@
 이 때 사용하는 빵판은, 다음과 같은 구조를 가지고 있다. <br>
 <img width="666" src="https://user-images.githubusercontent.com/29790334/51839290-337fa200-234c-11e9-8fdd-564f94562d53.jpg"> <br/>
 가장 오른쪽의 2줄과 왼쪽의 2줄은 각각 세로로 연결되어 있으며,<br>
-a~e열은 각각 1~30행 까지 가로로 연결되어 있고, f~j열 또한 각각 1~30행 까지 가로로 연결되어 있다.<br><br>
+a\~e열은 각각 1\~30행 까지 가로로 연결되어 있고, f\~j열 또한 각각 1\~30행 까지 가로로 연결되어 있다.<br><br>
 
 빵판의 구조를 고려하여, Adafruit Feather M0 보드와 CCS811 Air Quality Sensor, RGB-LED를 연결한 모습은 다음과 같다.<br>
 <img width="666" src="https://user-images.githubusercontent.com/29790334/36410155-adaf6ef0-1652-11e8-919f-82822c34480a.png"> <br><br>
