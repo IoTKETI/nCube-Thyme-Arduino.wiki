@@ -39,7 +39,7 @@ a\~e열은 각각 1\~30행 까지 가로로 연결되어 있고, f\~j열 또한 
 <img width="666" src="https://user-images.githubusercontent.com/29790334/36410155-adaf6ef0-1652-11e8-919f-82822c34480a.png"> <br><br>
 
 
-이로서 nCube-Air를 개발하기 위한 보드와 센서의 연결이 모두 끝났다.<br>
+이로서 nCube-Air를 개발하기 위한 보드와 센서의 연결이 모두 끝났다.<br><br>
 
 ## Contents
 1. [Indroduction](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki)
