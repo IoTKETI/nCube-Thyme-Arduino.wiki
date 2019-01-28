@@ -61,7 +61,7 @@ Network Name 또는 SSID에는 nCube-Air가 이용할 WiFi AP의 SSID를 입력�
 입력한 WiFi AP에 nCube-Air가 연결되고 난 이후에, 시리얼 모니터를 통해서 접속한 WiFi AP의 이름과 nCube-Air가 할당받은 IP주소를 확인할 수 있다. <br> 
 이후, nCube-Air는 Mobius에 리소스를 생성하고 센서의 데이터를 업로드하며, 시리얼 모니터를 통해서 이 과정을 확인할 수 있다. <br><br>
 
-이로서 nCube-Air의 소스 코드를 nCube-Air에 업로드 하고, 동작시키는 것이 완료되었다.
+이로서 nCube-Air의 소스 코드를 nCube-Air에 업로드 하고, 동작시키는 것이 완료되었다. <br><br>
 
 ## Contents
 1. [Indroduction](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki)
