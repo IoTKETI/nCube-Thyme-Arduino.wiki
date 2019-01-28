@@ -61,13 +61,17 @@ Location의 Use default location을 해제하고, 원하는 프로젝트 폴더 
 https://github.com/IoTKETI/nCube-Thyme-Arduino 링크에서 nCbue:Thyme for Arduino 라이브러리들을 다운로드 받고, <br/>
 압축을 풀어준다. <br><br>
 
-<img width="350" src="https://user-images.githubusercontent.com/29790334/49565826-e72b6d80-f96b-11e8-9a23-babfe2eccefa.png"> <br/>
-압축을 풀어 나온 라이브러리 폴더들을 생성한 프로젝트 폴더의 lib 폴더 내로 복사한다. <br><br>
+<img width="650" src="https://user-images.githubusercontent.com/29790334/51838985-38902180-234b-11e9-8c0b-9dbe08f1ab6e.png"> <br/>
+압축을 풀면, nCube-Thyme-Aruino/libraries 폴더 내에 nCube Thyme for Arduino를 <br>
+개발하기위해 필요한 라이브러리들이 있는것을 확인할 수 있다.<br><br> 
 
-<img width="800" src="https://user-images.githubusercontent.com/29790334/51321368-e7a83f80-1aa5-11e9-8aa1-4581c17fab34.png"> <br>
-VS Code의 사이드바에 있는 PlatformIO IDE 아이콘을 클릭하고, QUICK ACCESS메뉴의 Libraries메뉴를 클릭한다. <br>
-Libraries 메뉴의 Registry 탭에서 `ArduinoJson` `WiFi101` 두 라이브러리를 검색하고 설치한다. <br>
-<img width="600" src="https://user-images.githubusercontent.com/29790334/51321360-e414b880-1aa5-11e9-8f77-dd9177013be7.png"> <br><br>
+<img width="650" src="https://user-images.githubusercontent.com/29790334/51838987-3a59e500-234b-11e9-90d3-52e7c2e67845.png"> <br/>
+nCube-Thyme-Aruino/libraries 폴더의 라이브러리들을 생성한 프로젝트 폴더의 lib 폴더 내로 복사한다. <br><br>
+
+<img width="350" src="https://user-images.githubusercontent.com/29790334/51838992-3cbc3f00-234b-11e9-81ed-dded1abc32da.png"> <br/>
+nCube-Thyme-Arduino의 라이브러리들을 생성한 프로젝트 폴더 내의 lib 폴더로 복사한 모습이다.<br><br> 
+
+이로서 nCube:Thyme for Arduino를 개발하기 위한 개발 환경구성을 완료 하였다. <br>
 
 
 
