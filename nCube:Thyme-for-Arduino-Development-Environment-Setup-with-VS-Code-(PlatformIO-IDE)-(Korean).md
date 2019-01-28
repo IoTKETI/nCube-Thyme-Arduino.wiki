@@ -71,8 +71,7 @@ nCube-Thyme-Aruino/libraries 폴더의 라이브러리들을 생성한 프로젝
 <img width="350" src="https://user-images.githubusercontent.com/29790334/51838992-3cbc3f00-234b-11e9-81ed-dded1abc32da.png"> <br/>
 nCube-Thyme-Arduino의 라이브러리들을 생성한 프로젝트 폴더 내의 lib 폴더로 복사한 모습이다.<br><br> 
 
-이로서 nCube:Thyme for Arduino를 개발하기 위한 개발 환경구성을 완료 하였다. <br>
-
+이로서 nCube:Thyme for Arduino를 개발하기 위한 개발 환경구성을 완료 하였다. <br><br>
 
 
 ## Contents
