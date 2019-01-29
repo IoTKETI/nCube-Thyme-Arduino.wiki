@@ -35,6 +35,7 @@ Content(con)의 값에 0~7 사이의 값을 입력하여 Create 버튼을 클릭
 <img width="600" src="https://user-images.githubusercontent.com/29790334/36410154-abfce8da-1652-11e8-8168-ebb44bf4aa8a.png"> <br/>
 nCube-Air의 RGB-LED가 con의 값에 따라서 점멸한다. <br><br>
 
+이로서 nCube-Air가 측정하여 Mobius에 업로드한 공기 질 데이터를 조회하고, nCube-Air의 RGB-LED를 제어를 완료하였다. <br><br>
 
 ## Contents
 1. [Indroduction](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki)
