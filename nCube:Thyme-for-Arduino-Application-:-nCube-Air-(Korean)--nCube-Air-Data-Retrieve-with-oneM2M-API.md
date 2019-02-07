@@ -62,6 +62,48 @@ API의 목적지 path를 container 하위의 latest로 설정함으로써, Mobiu
 
 ## 4. Resource Discovery with Filter conditions
 
+### 4.1 Filter conditions
+oneM2M표준의 Mobius IoT 서비스 플랫폼은 Discovery 기능을 제공한다. <br>
+Mobius가 제공하는 Filter의 종류와 의미는 다음과 같다. <br>
+
+| Filter |      meaning      |
+|--------|-------------------|
+|   fu   | discovery 기능 사용 |
+|   ty   | 대상의 리소스 타입    |
+|  cra   | Create After      |
+|  crb   | Create Before     |
+|  lim   | 최근 순으로 갯수 제한  |
+
+
+fu filter의 값으로는 discovery 기능을 사용함을 의미하는 `1`을 사용할 수 있다. <br>
+ty filter의 값으로는 discovery 대상 리소스의 타입 번호를 사용할 수 있으며, 리소스별 타입 번호는 다음과 같다. <br>
+
+|        resource      |type number|
+|----------------------|-----------|
+|        CSEBase       | 1 |
+|          AE          | 2 |
+|    container(cnt)    | 3 |
+| contentInstance(cin) | 4 |
+|   subscription(sub)  | 23 |
+
+cra,crb filter의 값으로는 discovery 대상 기간의 날짜를 사용할 수 있으며, 날짜의 표현 형식은 `yyyyMMdd`이며, 특정 시간 조건을 사용할 때는 `yyyyMMddTHHmmss` 형식으로 사용한다. <br>
+lim filter의 값으로는 discovery 대상 리소스의 개수를 사용할 수 있다. <br>
+
+2019년 1월 1일 오후 3시 30분 이후부터 2019년 1월 31일 까지 생성된 co2 cnt 아래의 cin 리소스 중 최신 20개를 discovery 하는 API target path는 다음과 같다. <br>
+`{{mp_url}}/{{cb}}/air1-keti?fu=1&ty=4&cra=20190101T153000&crb=20190131&lim=20`
+
+### 4.2 nCube-Air Sensor Data Resource Discovery
+
+<img width="650" src="https://user-images.githubusercontent.com/29790334/52395055-066f8400-2af0-11e9-9823-89d60d39ea18.png"> <br>
+Mobius release2 (json) 콜렉션에서 `discovery` 항목을 선택한 뒤에, 조회하고자 하는 대상의 path와 Filter를 입력하고 Send 버튼을 클릭한다. <br>
+본 예제에서는 2019년 1월 1일부터 2019년 2월 1일 오후 12시 까지 nCube-Air가 co2 cnt에 업로드한 cin 리소스 중 최근 순으로 10개를 Discovery 하며, 해당하는 API target path는 `{{mp_url}}/{{cb}}/air1-keti/co2?fu=1&ty=4&cra=20190101&crb=20190201T120000&lim=10` 이다. <br><br>
+
+<img width="650" src="https://user-images.githubusercontent.com/29790334/52395056-08394780-2af0-11e9-989f-3aa18632e547.png"> <br>
+Discovery 결과 대상 path를 포함하여 filter 조건을 충족하는 리소스 10개의 path를 알 수 있다. <br><br>
+
+이로서 oneM2M API와 Postman을 이용하여 nCube-Air가 업로드 한 최신 데이터를 조회하고, Discovery를 이용하여 조건을 이용한 대상 리소스를 조회하였다. <br>
+
+
 
 ## Contents
 1. [Indroduction](https://github.com/IoTKETI/nCube-Thyme-Arduino/wiki)
