@@ -101,7 +101,7 @@ Mobius release2 (json) 콜렉션에서 `discovery` 항목을 선택한 뒤에, �
 <img width="650" src="https://user-images.githubusercontent.com/29790334/52395056-08394780-2af0-11e9-989f-3aa18632e547.png"> <br>
 Discovery 결과 대상 path를 포함하여 filter 조건을 충족하는 리소스 10개의 path를 알 수 있다. <br><br>
 
-이로서 oneM2M API와 Postman을 이용하여 nCube-Air가 업로드 한 최신 데이터를 조회하고, Discovery를 이용하여 조건을 이용한 대상 리소스를 조회하였다. <br>
+이로서 oneM2M API와 Postman을 이용하여 nCube-Air가 업로드 한 최신 데이터를 조회하고, Discovery를 이용하여 조건을 이용한 대상 리소스를 조회를 완료하였다. <br>
 
 
 
