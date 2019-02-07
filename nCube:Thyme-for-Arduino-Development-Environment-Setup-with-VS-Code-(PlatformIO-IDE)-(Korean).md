@@ -61,14 +61,11 @@ Location의 Use default location을 해제하고, 원하는 프로젝트 폴더 
 https://github.com/IoTKETI/nCube-Thyme-Arduino 링크에서 nCbue:Thyme for Arduino 라이브러리들을 다운로드 받고, <br/>
 압축을 풀어준다. <br><br>
 
-<img width="650" src="https://user-images.githubusercontent.com/29790334/51838985-38902180-234b-11e9-8c0b-9dbe08f1ab6e.png"> <br/>
-압축을 풀면, nCube-Thyme-Aruino/libraries 폴더 내에 nCube Thyme for Arduino를 <br>
-개발하기위해 필요한 라이브러리들이 있는것을 확인할 수 있다.<br><br> 
+<img width="650" src="https://user-images.githubusercontent.com/29790334/52390682-1d58ab00-2add-11e9-8fd1-d50b1751dc49.png"> <br/>
+nCube-Thyme-Aruino/libraries 폴더 내에 nCube Thyme for Arduino를 개발하기위해 필요한 라이브러리들을<br>
+생성한 프로젝트 폴더의 lib 폴더 내로 복사한다. <br><br>
 
-<img width="650" src="https://user-images.githubusercontent.com/29790334/51838987-3a59e500-234b-11e9-90d3-52e7c2e67845.png"> <br/>
-nCube-Thyme-Aruino/libraries 폴더의 라이브러리들을 생성한 프로젝트 폴더의 lib 폴더 내로 복사한다. <br><br>
-
-<img width="350" src="https://user-images.githubusercontent.com/29790334/51838992-3cbc3f00-234b-11e9-81ed-dded1abc32da.png"> <br/>
+<img width="350" src="https://user-images.githubusercontent.com/29790334/52390683-1fbb0500-2add-11e9-9216-5cf7bff3e431.png"> <br/>
 nCube-Thyme-Arduino의 라이브러리들을 생성한 프로젝트 폴더 내의 lib 폴더로 복사한 모습이다.<br><br> 
 
 이로서 nCube:Thyme for Arduino를 개발하기 위한 개발 환경구성을 완료 하였다. <br><br>
