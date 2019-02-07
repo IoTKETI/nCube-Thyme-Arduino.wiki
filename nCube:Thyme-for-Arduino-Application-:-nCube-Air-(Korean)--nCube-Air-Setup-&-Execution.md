@@ -3,7 +3,7 @@
 <img width="800" src="https://user-images.githubusercontent.com/29790334/51839962-11871f00-234e-11e9-9f5b-cf23efbc34b6.png"> <br>
 lib/OneM2MClient/examples/nCube-Air 디렉토리에 있는 nCube-Air.ino 소스 코드를 src 디렉토리에 복사하고, 기존 src 디렉토리에 main.cpp 파일을 삭제한다. <br><br>
 
-<img width="350" src="https://user-images.githubusercontent.com/29790334/51324185-65237e00-1aad-11e9-92fd-a42a94bf16d8.png"> <br>
+<img width="350" src="https://user-images.githubusercontent.com/29790334/52391538-f8663700-2ae0-11e9-8c6a-b5f671a33f69.png"> <br>
 nCube-Air.ino 파일을 src 디렉토리에 복사한 결과이다. <br><br>
 
 <img width="600" src="https://user-images.githubusercontent.com/29790334/51325487-5ee2d100-1ab0-11e9-809c-6e6bfacdb905.png"><br>
@@ -44,6 +44,9 @@ nCube-Air는 WiFi 연결을 통해서 MQTT 프로토콜로 Mobius와 통신해�
 따라서 nCube-Air가 스스로 WiFi AP로 동작하면서 웹서버를 구동함으로써, 사용자가 nCube-Air가 이용할 수 있는 WiFi AP 정보를 입력할 수 있도록  동작하는것이 Provision 모드이다. <br>
 Provision 모드에 있는 nCube-Air에 WiFi 로 접속하여, nCube-Air의 웹 서버를 통해서 nCube-Air가 사용할 수 있는 WiFi AP 정보를 입력하면, nCube-Air가 WiFi AP 모드를 해제하고, 사용자가 입력한 WiFi 정보를 이용하여 WiFi AP에 접속할 수 있다. <br><br>
 
+<img width="400" src="https://user-images.githubusercontent.com/29790334/52391622-71fe2500-2ae1-11e9-9e4a-ded2a73afbdf.png"> <br>
+Provision 모드에서는 Red LED가 빠르게 점멸하고, Green LED가 점등된 상태가 유지된다. <br><br>
+
 <img width="600" src="https://user-images.githubusercontent.com/29790334/51454138-8ecaf680-1d86-11e9-8c26-63147ab5755e.png"> <br/>
 Adafruit Feather M0 보드의 WiFi 모듈 위에 붙어있는 스티커의 정보중에 MAC 주소의 마지막 네 자리의 문자를 기억하고, <br><br>
 
@@ -60,6 +63,8 @@ Network Name 또는 SSID에는 nCube-Air가 이용할 WiFi AP의 SSID를 입력�
 <img width="600" src="https://user-images.githubusercontent.com/29790334/51327883-9738de00-1ab5-11e9-8ccd-d0583d7a30ec.png"> <br/>
 입력한 WiFi AP에 nCube-Air가 연결되고 난 이후에, 시리얼 모니터를 통해서 접속한 WiFi AP의 이름과 nCube-Air가 할당받은 IP주소를 확인할 수 있다. <br> 
 이후, nCube-Air는 Mobius에 리소스를 생성하고 센서의 데이터를 업로드하며, 시리얼 모니터를 통해서 이 과정을 확인할 수 있다. <br><br>
+
+WiFi 연결이 된 이후에는 Red LED가 소등되고, Green LED가 점등되며, 데이터가 발생하여 WiFi를 통해서 Mobius로 업로드 할 때 Orange LED가 점멸한다. <br><br>
 
 이로서 nCube-Air의 소스 코드를 nCube-Air에 업로드 하고, 동작시키는 것이 완료되었다. <br><br>
 
